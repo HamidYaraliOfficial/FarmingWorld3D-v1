@@ -1,0 +1,37 @@
+// NOTE (honest status): this Gradle project was WRITTEN but NOT executed in the authoring sandbox (Google Maven / Gradle distribution were not reachable).
+// The delivered APK was built with scripts/build-apk.mjs (aapt + javac + dx + apksigner). Use this project for Android Studio / GitHub Actions.
+plugins { id 'com.android.application' }
+def pkg = new groovy.json.JsonSlurper().parse(file("$rootDir/../package.json"))
+def v = pkg.version.tokenize('.').collect { it as int }
+def ksProps = new Properties()
+def ksFile = System.getenv('FW_KEYSTORE_PROPS') ? file(System.getenv('FW_KEYSTORE_PROPS')) : file("$rootDir/../../Keystore/keystore.properties")
+if (ksFile.exists()) ksFile.withInputStream { ksProps.load(it) }
+android {
+    namespace 'com.hamidyarali.farmingworld3d'
+    compileSdk 34
+    defaultConfig {
+        applicationId 'com.hamidyarali.farmingworld3d'
+        minSdk 24
+        targetSdk 34
+        versionCode v[0] * 10000 + v[1] * 100 + v[2]   // 1.2.3 -> 10203 ; must increase on every release
+        versionName pkg.version
+    }
+    signingConfigs {
+        release {
+            if (ksProps['storeFile']) { storeFile (new File(ksProps['storeFile']).isAbsolute() ? file(ksProps['storeFile']) : new File(ksFile.parentFile, ksProps['storeFile'])); storePassword ksProps['storePassword']; keyAlias ksProps['keyAlias']; keyPassword ksProps['keyPassword'] }
+        }
+    }
+    buildTypes {
+        release { minifyEnabled false; debuggable false; signingConfig signingConfigs.release }   // never falls back to the debug key
+    }
+    sourceSets { main { assets.srcDirs = ["$buildDir/generated/webassets"] } }
+    compileOptions { sourceCompatibility JavaVersion.VERSION_1_8; targetCompatibility JavaVersion.VERSION_1_8 }
+    packagingOptions { jniLibs { useLegacyPackaging = false } }
+}
+tasks.register('buildWeb', Exec) { workingDir "$rootDir/.."; commandLine 'node', 'scripts/build-web.mjs' }
+tasks.register('copyWww', Copy) { dependsOn 'buildWeb'; from "$rootDir/../build/www"; into "$buildDir/generated/webassets/www" }
+preBuild.dependsOn 'copyWww'
+gradle.taskGraph.whenReady { graph ->
+    if (graph.allTasks.any { it.name.toLowerCase().contains('release') } && !ksProps['storeFile'])
+        throw new GradleException('Release keystore missing: refusing to build (no debug-key fallback). See documentation/KEYSTORE.md')
+}

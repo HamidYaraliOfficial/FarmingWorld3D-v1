@@ -1,0 +1,86 @@
+{
+ "$schema": "http://json-schema.org/draft-07/schema#",
+ "title": "FarmingWorld3D crop record",
+ "type": "object",
+ "required": [
+  "id",
+  "group",
+  "names",
+  "taxon",
+  "type",
+  "regions",
+  "site",
+  "soil",
+  "climate",
+  "sowing",
+  "stages",
+  "cycle",
+  "water",
+  "nutrition",
+  "pests",
+  "harvest",
+  "economy",
+  "game",
+  "desc",
+  "uses",
+  "reference"
+ ],
+ "properties": {
+  "id": {
+   "type": "string",
+   "pattern": "^FW-[A-Z]{3}-\\d{4}$"
+  },
+  "group": {
+   "enum": [
+    "grain",
+    "legume",
+    "veg",
+    "gh",
+    "fruit",
+    "tree",
+    "nut",
+    "med",
+    "arom",
+    "oil",
+    "ind",
+    "root",
+    "tuber",
+    "forage",
+    "flower"
+   ]
+  },
+  "names": {
+   "required": [
+    "fa",
+    "en",
+    "sci",
+    "family",
+    "familyFa"
+   ]
+  },
+  "climate": {
+   "required": [
+    "tmin",
+    "topt",
+    "tmax",
+    "frost",
+    "drought"
+   ]
+  },
+  "harvest": {
+   "required": [
+    "daysToHarvest",
+    "yieldTHa",
+    "tool"
+   ]
+  },
+  "economy": {
+   "required": [
+    "seedPrice",
+    "basePricePerKg",
+    "costPerHa"
+   ]
+  }
+ },
+ "notes": "Numeric ranges are game-model approximations (see README); not agronomic advice."
+}

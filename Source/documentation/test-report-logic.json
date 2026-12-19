@@ -1,0 +1,171 @@
+{
+ "generated": "2026-12-13T19:34:10.736Z",
+ "passed": 41,
+ "failed": 0,
+ "tests": [
+  {
+   "name": "db: at least 1000 records",
+   "ok": true
+  },
+  {
+   "name": "db: unique ids and scientific names",
+   "ok": true
+  },
+  {
+   "name": "db: all 15 group files present",
+   "ok": true
+  },
+  {
+   "name": "db: bilingual names & descriptions",
+   "ok": true
+  },
+  {
+   "name": "db: required agronomy blocks on every record",
+   "ok": true
+  },
+  {
+   "name": "db: temperature/pH/duration sanity",
+   "ok": true
+  },
+  {
+   "name": "db: every crop has at least one good/marginal region or greenhouse flag",
+   "ok": true
+  },
+  {
+   "name": "db: 15 regions defined",
+   "ok": true
+  },
+  {
+   "name": "sim: new game state is valid & has starter plots",
+   "ok": true
+  },
+  {
+   "name": "sim: weather deterministic per region/day",
+   "ok": true
+  },
+  {
+   "name": "sim: sowing requires tilled soil and seeds",
+   "ok": true
+  },
+  {
+   "name": "sim: cannot sow without owning seed",
+   "ok": true
+  },
+  {
+   "name": "sim: watering raises soil moisture",
+   "ok": true
+  },
+  {
+   "name": "sim: fertilizer changes soil nutrients and consumes stock",
+   "ok": true
+  },
+  {
+   "name": "sim: lime raises pH, sulfur lowers pH",
+   "ok": true
+  },
+  {
+   "name": "sim: money never goes negative from purchases",
+   "ok": true
+  },
+  {
+   "name": "sim: inventory cannot go negative / oversell rejected",
+   "ok": true
+  },
+  {
+   "name": "sim: market price falls after selling and recovers",
+   "ok": true
+  },
+  {
+   "name": "sim: full wheat cycle sow→irrigate→fertilize→grow→harvest→inventory",
+   "ok": true
+  },
+  {
+   "name": "sim: tomato cycle yields profit above seed cost",
+   "ok": true
+  },
+  {
+   "name": "sim: potato, carrot, lettuce, pea cycles complete",
+   "ok": true
+  },
+  {
+   "name": "sim: tropical rice completes in tropical region",
+   "ok": true
+  },
+  {
+   "name": "sim: orchard tree (apple) bears fruit after juvenile years",
+   "ok": true
+  },
+  {
+   "name": "sim: frost kills frost-tender crop sown too early",
+   "ok": true
+  },
+  {
+   "name": "sim: greenhouse protects against cold and requires money",
+   "ok": true
+  },
+  {
+   "name": "sim: irrigation system needs pump (drip) and then waters automatically",
+   "ok": true
+  },
+  {
+   "name": "sim: tractor + plow tills 3 plots in one pass",
+   "ok": true
+  },
+  {
+   "name": "sim: machine wear reduces condition and repair restores",
+   "ok": true
+  },
+  {
+   "name": "sim: land purchase, rent and sale rules",
+   "ok": true
+  },
+  {
+   "name": "sim: new region farm purchase",
+   "ok": true
+  },
+  {
+   "name": "sim: lab test gives advice for the chosen crop",
+   "ok": true
+  },
+  {
+   "name": "sim: animals need housing, produce, and need feed",
+   "ok": true
+  },
+  {
+   "name": "sim: factory converts inventory with ratio",
+   "ok": true
+  },
+  {
+   "name": "sim: workers perform watering and cost wages",
+   "ok": true
+  },
+  {
+   "name": "sim: missions pay rewards once",
+   "ok": true
+  },
+  {
+   "name": "sim: speed clock advances days",
+   "ok": true
+  },
+  {
+   "name": "save: serialize/load round trip preserves state",
+   "ok": true
+  },
+  {
+   "name": "save: repair fixes NaN, negative, unknown crops",
+   "ok": true
+  },
+  {
+   "name": "save: corrupted JSON is rejected (caller falls back to backup)",
+   "ok": true
+  },
+  {
+   "name": "perf: 400 game days with 5 regions under 5s",
+   "ok": true
+  },
+  {
+   "name": "long run: 8 game years without NaN or exceptions",
+   "ok": true
+  }
+ ]
+}

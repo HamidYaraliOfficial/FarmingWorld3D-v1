@@ -1,0 +1,25 @@
+{
+  "name": "farming-world-3d",
+  "version": "1.0.0",
+  "description": "FARMING WORLD 3D — offline 3D farming simulator & agriculture academy (Android WebView app)",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "crops": "node scripts/build-crops.mjs && node scripts/validate-crops.mjs",
+    "web": "node scripts/build-web.mjs",
+    "test": "node tests/run-tests.mjs",
+    "apk": "node scripts/build-apk.mjs",
+    "e2e": "node tests/e2e.mjs",
+    "assets": "python3 scripts/gen-assets.py",
+    "keystore": "node scripts/make-keystore.mjs",
+    "shots": "node scripts/make-screenshots.mjs"
+  },
+  "license": "MIT",
+  "author": "Hamid Yarali & Hamed Yarali",
+  "devDependencies": {
+    "three": "0.150.1",
+    "esbuild": "0.21.5",
+    "es-check": "7.2.1",
+    "playwright": "1.49.1"
+  }
+}

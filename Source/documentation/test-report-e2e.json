@@ -1,0 +1,229 @@
+{
+ "generated": "2026-12-13T19:34:50.975Z",
+ "engine": "Chromium (Playwright) with Android UA/touch emulation, SwiftShader WebGL",
+ "notRunOn": "real Android device/emulator",
+ "passed": 44,
+ "failed": 0,
+ "results": [
+  {
+   "name": "boots to main menu (no loading hang)",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "name": "crop DB loaded in browser (>=1000)",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "name": "persian UI is RTL",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "name": "HUD visible after starting game",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "name": "tapping plot with Till tool tills it",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "name": "sowing plants the starter wheat on the plot",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "name": "watering raises soil moisture",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "name": "time passes at speed x40 (days advance)",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "name": "3D plant mesh exists for planted plot",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "name": "panel opens: catalog",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "name": "panel opens: inv",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "name": "panel opens: map",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "name": "panel opens: academy",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "name": "panel opens: machine",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "name": "panel opens: ranch",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "name": "panel opens: factory",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "name": "panel opens: lab",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "name": "panel opens: missions",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "name": "panel opens: workers",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "name": "panel opens: settings",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "name": "panel opens: saves",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "name": "panel opens: about",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "name": "panel opens: plot",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "name": "catalog Persian search finds apple",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "name": "catalog group filter works",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "name": "crop detail shows soil/climate/pests sections",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "name": "buying seed costs money",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "name": "region travel changes world",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "name": "Back button: game→menu→(menu closes)→game pause",
+   "ok": true,
+   "info": "[\"game\",\"menu\",\"game\"]"
+  },
+  {
+   "name": "manual save works",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "name": "pagehide autosaves",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "name": "load slot restores state",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "name": "corrupted save is rejected with message",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "name": "English switches to LTR",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "name": "no external network requests",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "name": "no JS errors during session",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "name": "640x360: HUD and toolbar do not overlap",
+   "ok": true,
+   "info": "{\"hudTools\":false,\"joyTools\":false,\"tlw\":605.109375,\"vw\":640}"
+  },
+  {
+   "name": "640x360: joystick does not cover toolbar",
+   "ok": true,
+   "info": "{\"hudTools\":false,\"joyTools\":false,\"tlw\":605.109375,\"vw\":640}"
+  },
+  {
+   "name": "RTL 640x360: HUD and toolbar do not overlap",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "name": "no JS errors (small viewport)",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "name": "old-engine simulation: app boots without modern JS APIs",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "name": "old-engine simulation: game starts",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "name": "broken game.js: boot screen shows diagnostics (step, error, Chrome, WebGL, size)",
+   "ok": true,
+   "info": "Step: start\nTime: 0.0s\nChrome/WebView: 80\nWebGL2=true WebGL1=false\nScreen: 851x393 @1\nUA: Mozilla/5.0 (Linux; Android 10; SM-A105F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/80.0.3987.162 Mobile S"
+  },
+  {
+   "name": "corrupt data file: boot screen reports the failing step",
+   "ok": true,
+   "info": "Step: crops 1/15\nTime: 0.1s\nChrome/WebView: 80\nWebGL2=true WebGL1=false\nScreen: 851x393 @1\nUA: Mozilla/5.0 (Linux; Android 10; SM-A105F) AppleWebKit/537.36 (KHT"
+  }
+ ]
+}
