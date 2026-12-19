@@ -1,0 +1,34 @@
+FarmingWorld3D-1.0.0-release.apk
+Size: 7426161 bytes
+SHA-256 (file): 1809db4a117a9101e3ead8dbfb55684fe32fb2b11c8ee607180a048d19942a68
+
+Verifies
+Verified using v1 scheme (JAR signing): true
+Verified using v2 scheme (APK Signature Scheme v2): true
+Verified using v3 scheme (APK Signature Scheme v3): true
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+Signer #1 certificate DN: CN=Hamid Yarali, OU=FARMING WORLD 3D, O=Hamid Yarali
+Signer #1 certificate SHA-256 digest: df7caa137672610602af6680ebbb3da81aa909b778cde2e589407f3c0ec82912
+Signer #1 certificate SHA-1 digest: 65b9afaa871cd03c7f0786b9ad1b6b40f62e4997
+Signer #1 certificate MD5 digest: b88553c458aad443852f8284d3245206
+Signer #1 key algorithm: RSA
+Signer #1 key size (bits): 4096
+Signer #1 public key SHA-256 digest: 572fac014f3c3d37b665689f758faf313b4a70b10a08c827b141be81493d7e72
+Signer #1 public key SHA-1 digest: 23f8ad12fd23d9a282a2b30eccaf85ecd5e96e98
+Signer #1 public key MD5 digest: 7537ed33709b5ab3e108b60113eb6145
+
+--- manifest summary ---
+package: name='com.hamidyarali.farmingworld3d' versionCode='10000' versionName='1.0.0' platformBuildVersionName='6.0.1' platformBuildVersionCode='23'
+sdkVersion:'24'
+targetSdkVersion:'34'
+application-label:'FARMING WORLD 3D'
+application-label-fa:'دنیای کشاورزی'
+launchable-activity: name='com.hamidyarali.farmingworld3d.MainActivity'  label='' icon=''
+supports-screens: 'small' 'normal' 'large' 'xlarge'
+supports-any-density: 'true'
+densities: '160' '240' '320' '480' '640' '65534'
+--- permissions ---
+package: com.hamidyarali.farmingworld3d
+
