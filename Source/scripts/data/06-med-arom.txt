@@ -1,0 +1,185 @@
+@med med-perennial Asteraceae
+سرخارگل|Purple coneflower|Echinacea purpurea|y=3
+سرخارگل باریک‌برگ|Narrow-leaf coneflower|Echinacea angustifolia|y=2.5
+بومادران|Yarrow|Achillea millefolium|y=4,pr=8
+خارمریم|Milk thistle|Silybum marianum|life=a,d=200,y=1.5,pr=8
+افسنطین|Wormwood|Artemisia absinthium|y=4,pr=9,dr=.9
+درمنه یکساله|Sweet wormwood|Artemisia annua|life=a,d=150,y=3,pr=10
+زنجبیل شامی|Elecampane|Inula helenium|y=6,pr=7
+آرنیکا|Arnica|Arnica montana|y=.8,pr=40,tm=-30,ph=5-6.5
+@med herb-cool Asteraceae
+بابونه آلمانی|German chamomile|Matricaria chamomilla|d=100,y=1.2,pr=12
+@med med-perennial Asteraceae
+بابونه رومی|Roman chamomile|Chamaemelum nobile|y=1.5,pr=14
+@med med-perennial Lamiaceae
+بادرنجبویه|Lemon balm|Melissa officinalis|y=5,pr=6
+مریم‌گلی دارویی|Common sage|Salvia officinalis|y=4,pr=6
+مریم‌گلی ریشه‌قرمز (دانشن)|Danshen|Salvia miltiorrhiza|y=2.5,pr=12
+اسکالکپ بایکال|Baikal skullcap|Scutellaria baicalensis|y=2,pr=14,tm=-30
+مادرانه|Motherwort|Leonurus cardiaca|y=3,pr=7
+زوفا|Hyssop|Hyssopus officinalis|y=4,pr=8
+بتونی|Wood betony|Stachys officinalis|y=2.5,pr=8
+پونه‌سای (سلف‌هیل)|Self-heal|Prunella vulgaris|y=2,pr=8
+ریحان مقدس (تولسی)|Holy basil|Ocimum tenuiflorum|life=a,d=110,y=3,pr=9,tm=8,to=22-32
+فراسیون|White horehound|Marrubium vulgare|y=3,pr=8,dr=.9
+پونه گربه‌ای|Catnip|Nepeta cataria|y=4,pr=6
+مریم‌نخودی|Clary sage|Salvia sclarea|y=3,pr=12
+@med med-perennial Valerianaceae
+سنبل‌الطیب|Valerian|Valeriana officinalis|y=3,pr=14,f=Caprifoliaceae
+@med med-perennial Araliaceae
+جینسینگ آسیایی|Asian ginseng|Panax ginseng|y=.6,pr=150,juv=4,yrs=8,lt=partial,tm=-25,to=10-20,tx=28
+جینسینگ آمریکایی|American ginseng|Panax quinquefolius|y=.5,pr=120,juv=4,yrs=8,lt=partial,tm=-30,to=10-20,tx=28
+@med med-perennial Solanaceae
+اشواگاندا|Ashwagandha|Withania somnifera|life=a,d=170,y=.8,pr=10,tm=3,to=20-32,dr=.9
+@med med-perennial Asphodelaceae
+آلوئه‌ورا|Aloe vera|Aloe vera|y=40,pr=.8,dr=.98,tm=3,to=18-32,juv=1,yrs=5
+@med med-perennial Hypericaceae
+گل راعی|St John's wort|Hypericum perforatum|y=3,pr=7
+@med med-perennial Malvaceae
+ختمی|Marshmallow|Althaea officinalis|y=5,pr=6
+پنیرک|Common mallow|Malva sylvestris|y=4,pr=5
+@med herb-cool Fabaceae
+شنبلیله|Fenugreek|Trigonella foenum-graecum|d=110,y=1.5,pr=2.5
+@med herb-cool Plantaginaceae
+اسفرزه|Psyllium|Plantago ovata|d=110,y=.9,pr=9,dr=.8
+بارهنگ|Broadleaf plantain|Plantago major|life=p,d=100,y=4,pr=4
+@med med-perennial Urticaceae
+گزنه|Stinging nettle|Urtica dioica|y=6,pr=3
+@med med-perennial Crassulaceae
+رودیولا (ریشه طلایی)|Rhodiola|Rhodiola rosea|y=.8,pr=60,juv=3,tm=-40,tx=26
+@med med-perennial Fabaceae
+گون چینی (آستراگالوس)|Astragalus|Astragalus mongholicus|y=2,pr=12,tm=-30,dr=.8
+@med med-perennial Apiaceae
+دانگ‌گوی (آنجلیکای چینی)|Dong quai|Angelica sinensis|y=2,pr=14,tm=-20,to=10-20
+گوتوکولا|Gotu kola|Centella asiatica|y=8,pr=5,tm=2,to=20-30,m=herb
+@med med-perennial Ranunculaceae
+زرد‌ریشه (گلدن‌سیل)|Goldenseal|Hydrastis canadensis|y=.8,pr=90,lt=partial,tm=-30,tx=28
+کوهوش سیاه|Black cohosh|Actaea racemosa|y=1,pr=30,lt=partial,tm=-30,tx=28
+@med med-perennial Plantaginaceae
+براهمی (باکوپا)|Brahmi|Bacopa monnieri|y=6,pr=6,tm=8,to=22-32,dn=.1
+@med tree-trop Meliaceae
+نیم (چریش هندی)|Neem|Azadirachta indica|y=3,pr=1.5,dr=.9,tm=3
+@med tree-trop Moringaceae
+مورینگا|Moringa|Moringa oleifera|y=12,pr=1.8,dr=.85,juv=1,tm=5
+@med tree-trop Ginkgoaceae
+جینکو|Ginkgo|Ginkgo biloba|y=2,pr=3,tm=-30,juv=8,so=loam
+@med shrub-fruit Fabaceae
+سنا (سنای مکی)|Senna|Senna alexandrina|y=2.5,pr=3,dr=.9,tm=3,to=22-34
+@med shrub-fruit Lythraceae
+حنا|Henna|Lawsonia inermis|y=3,pr=2.5,tm=8,to=24-36,dr=.9
+@med med-perennial Gentianaceae
+جنتیانا (جنطیانا)|Yellow gentian|Gentiana lutea|y=1.5,pr=30,juv=5,tm=-35,tx=26
+@med herb-cool Scrophulariaceae
+گل ماهور|Mullein|Verbascum thapsus|life=b,d=300,y=2,pr=6,f=Scrophulariaceae
+@med herb-cool Boraginaceae
+گل‌گاوزبان ایرانی|Persian viper's bugloss|Echium amoenum|d=240,y=1.2,pr=18
+گل گاوزبان|Borage (herb)|Borago officinalis 'Herb'|d=90,y=3,pr=5
+@med herb-cool Papaveraceae
+شاه‌تره|Fumitory|Fumaria parviflora|d=90,y=1.5,pr=6
+@med herb-cool Ranunculaceae
+سیاه‌دانه|Black seed (Nigella)|Nigella sativa|d=120,y=1,pr=8
+@med herb-cool Fabaceae
+خارشتر|Camelthorn|Alhagi maurorum|life=p,d=150,y=3,pr=4,dr=.99,sa=14,m=shrub
+@med herb-cool Lamiaceae
+کاکوتی|Ziziphora|Ziziphora clinopodioides|life=p,d=120,y=2,pr=12,dr=.9,m=herb
+@med herb-cool Apiaceae
+وشا|Ammoniacum|Dorema ammoniacum|life=p,d=720,y=.3,pr=40,dr=.97
+@med herb-cool Apiaceae
+زیره کرمانی|Black cumin of Kerman|Bunium persicum|life=p,d=240,y=.6,pr=25,dr=.9
+@med herb-cool Asteraceae
+گل‌ستاره (کاسنی تلخ)|Bitter chicory root|Cichorium intybus 'Root'|life=b,d=240,y=15,pr=.5
+@med med-perennial Apocynaceae
+پیرانچه (پروانه‌گل)|Butterfly weed|Asclepias tuberosa|y=1.5,pr=9,dr=.9,tm=-35
+@med med-perennial Verbenaceae
+شاهسپرم|Vervain|Verbena officinalis|y=3,pr=6
+@med med-perennial Boraginaceae
+سمفیتوم (کنفری)|Comfrey|Symphytum officinale|y=8,pr=4
+@med med-perennial Polygonaceae
+ریوند (ریواس دارویی)|Chinese rhubarb|Rheum palmatum|y=6,pr=8,tm=-30
+@med med-perennial Brassicaceae
+ترب دارویی (ورونیکا)|Woad|Isatis tinctoria|life=b,y=3,pr=4,tm=-25
+@arom herb-warm Lamiaceae
+ریحان|Sweet basil|Ocimum basilicum|d=80
+~جنوا:Genovese;تایلندی:Thai;بنفش:Purple Ruffles;لیمویی:Lemon;ایرانی بنفش:Persian purple
+@arom herb-med Lamiaceae
+نعناع فلفلی|Peppermint|Mentha × piperita|y=10,pr=3,hv=3,life=p
+نعناع باغی|Spearmint|Mentha spicata|y=10,pr=3,hv=3
+پونه|Pennyroyal|Mentha pulegium|y=8,pr=3,hv=3
+پونه کوهی|Horse mint|Mentha longifolia|y=7,pr=3,hv=3
+نعناع سیب|Apple mint|Mentha suaveolens|y=9,pr=3
+آویشن باغی|Garden thyme|Thymus vulgaris|y=4,pr=8
+~فرانسوی:French;لیمویی:Lemon thyme
+آویشن شیرازی|Persian thyme|Thymus kotschyanus|y=3,pr=10
+آویشن وحشی|Wild thyme|Thymus serpyllum|y=3,pr=8
+مرزنجوش|Oregano|Origanum vulgare|y=4,pr=7
+مرزنجوش شیرین|Sweet marjoram|Origanum majorana|y=4,pr=8,tm=0
+مرزه تابستانه|Summer savory|Satureja hortensis|life=a,d=100,y=4,pr=6
+مرزه زمستانه|Winter savory|Satureja montana|y=3,pr=7
+رزماری|Rosemary|Salvia rosmarinus|y=5,pr=6
+اسطوخودوس|English lavender|Lavandula angustifolia|y=3,pr=8
+~هیدکوت:Hidcote;مونستد:Munstead
+اسطوخودوس هیبرید (لاواندین)|Lavandin|Lavandula × intermedia|y=6,pr=5
+بادرشبو|Moldavian dragonhead|Dracocephalum moldavica|life=a,d=90,y=3,pr=7
+شیسو|Perilla (Shiso)|Perilla frutescens|life=a,d=100,y=8,pr=4
+@arom herb-warm Verbenaceae
+به‌لیمو|Lemon verbena|Aloysia citrodora|life=p,d=90,y=6,pr=6,hv=3,tm=-8
+@arom tropical-herb Poaceae
+علف‌لیمو|Lemongrass|Cymbopogon citratus|y=25,pr=1.2,tm=8,hv=4,d=90
+سیترونلا|Citronella grass|Cymbopogon nardus|y=20,pr=2,tm=8,hv=3
+وتیور|Vetiver|Chrysopogon zizanioides|y=3,pr=18,tm=2,d=360
+@arom herb-warm Lamiaceae
+پچولی|Patchouli|Pogostemon cablin|life=p,y=6,pr=8,tm=10,hv=3
+@arom herb-warm Geraniaceae
+عطریه (شمعدانی معطر)|Rose geranium|Pelargonium graveolens|life=p,y=10,pr=5,tm=2,hv=2
+@arom herb-cool Apiaceae
+شوید|Dill|Anethum graveolens|d=70,y=8,pr=2
+گشنیز|Coriander|Coriandrum sativum|d=60,y=2,pr=3
+جعفری|Parsley|Petroselinum crispum|life=b,d=85,y=14,pr=2
+~برگ‌فرفری:Curled;برگ‌صاف ایتالیایی:Italian flat
+شوید فرانسوی (شروِل)|Chervil|Anthriscus cerefolium|d=60,y=6,pr=5
+رازیانه|Fennel seed|Foeniculum vulgare|life=p,d=180,y=2,pr=3
+انیسون|Anise|Pimpinella anisum|d=120,y=1,pr=6
+زیره سیاه|Caraway|Carum carvi|life=b,d=300,y=1.5,pr=4
+زیره سبز|Cumin|Cuminum cyminum|d=105,y=.8,pr=5,dr=.8
+زنیان|Ajwain|Trachyspermum ammi|d=130,y=.8,pr=6
+کرفس دانه‌ای|Celery seed|Apium graveolens 'Seed'|life=b,d=200,y=1.5,pr=5
+تره‌فرنگی کوهی (لواج)|Lovage|Levisticum officinale|life=p,d=120,y=8,pr=4
+گلپر|Persian hogweed|Heracleum persicum|life=p,d=200,y=.8,pr=15,tm=-25
+خوشاریزه|Echinophora|Echinophora platyloba|life=p,d=150,y=3,pr=6
+چویل|Ferulago|Ferulago angulata|life=p,d=200,y=2,pr=8,dr=.9
+کلوس|Kelussia|Kelussia odoratissima|life=p,d=360,y=2,pr=12,tm=-25,to=10-20
+@arom med-perennial Asteraceae
+ترخون|Tarragon|Artemisia dracunculus|y=6,pr=8
+@arom tree-subtrop Lauraceae
+برگ بو|Bay laurel|Laurus nobilis|y=3,pr=4,tm=-10
+دارچین|Cinnamon|Cinnamomum verum|y=1.5,pr=8,tm=12,juv=3
+کافور|Camphor tree|Cinnamomum camphora|y=2,pr=3,tm=-8
+@arom tree-trop Myrtaceae
+میخک (گل میخک)|Clove|Syzygium aromaticum|y=1.2,pr=12,tm=12,juv=6
+فلفل جاماییکایی|Allspice|Pimenta dioica|y=1.5,pr=9,tm=10
+@arom tree-trop Myristicaceae
+جوز هندی|Nutmeg|Myristica fragrans|y=1.5,pr=14,tm=12,juv=7
+@arom tree-trop Rutaceae
+برگ کاری|Curry leaf|Murraya koenigii|y=5,pr=4,tm=5,juv=2
+بِرگاموت|Bergamot orange|Citrus bergamia|y=18,pr=2,tm=-4
+@arom tree-trop Santalaceae
+صندل|Sandalwood|Santalum album|y=.2,pr=200,juv=12,tm=8
+@arom tree-trop Annonaceae
+یلانگ‌یلانگ|Ylang-ylang|Cananga odorata|y=2,pr=12,tm=12,juv=4
+@arom tree-subtrop Burseraceae
+کندر|Frankincense|Boswellia sacra|y=.3,pr=60,dr=.98,juv=8,tm=0
+@arom tree-subtrop Anacardiaceae
+سماق|Sumac|Rhus coriaria|y=1.5,pr=6,dr=.95,tm=-20
+سقز (مصطکی)|Mastic tree|Pistacia lentiscus|y=.1,pr=60,dr=.95,tm=-8,juv=6
+@arom vine Piperaceae
+فلفل سیاه|Black pepper|Piper nigrum|y=3,pr=7,tm=12,to=24-32,juv=3
+@arom tropical-herb Zingiberaceae
+هل|Cardamom|Elettaria cardamomum|y=.6,pr=25,tm=10,lt=partial,d=330
+@arom vine Orchidaceae
+وانیل|Vanilla|Vanilla planifolia|y=.5,pr=120,tm=12,juv=3,lt=partial
+@arom tree-trop Schisandraceae
+بادیان ستاره‌ای|Star anise|Illicium verum|y=.8,pr=12,tm=0,juv=6
+@arom herb-med Violaceae
+بنفشه معطر|Sweet violet|Viola odorata|y=2,pr=12,tm=-20
+@arom herb-med Poaceae
+علف رزی (پالمروزا)|Palmarosa|Cymbopogon martinii|y=15,pr=5,tm=8

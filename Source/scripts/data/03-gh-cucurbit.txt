@@ -1,0 +1,42 @@
+@gh fruitveg Solanaceae
+گوجه‌فرنگی|Tomato|Solanum lycopersicum|d=120,y=100
+~رما:Roma;سن مارزانو:San Marzano;استیک (بیف‌استیک):Beefsteak;گیلاسی:Cherry;برندی‌واین:Brandywine;مانی‌میکر:Moneymaker;ارلی گرل:Early Girl;چروکی پرپل:Cherokee Purple;سان‌گلد:Sungold;مارماند:Marmande;بتر بوی:Better Boy;بلک کریم:Black Krim;انگوری:Grape;قلب گاوی:Oxheart
+گوجه‌فرنگی رز (خوشه‌ای)|Truss tomato|Solanum lycopersicum 'Truss'|d=125,y=120,pr=.9
+گوجه‌فرنگی گلخانه‌ای هیدروپونیک|Hydroponic tomato|Solanum lycopersicum 'Hydroponic'|d=120,y=160,pr=.9
+فلفل دلمه‌ای گلخانه‌ای|Greenhouse bell pepper|Capsicum annuum 'Greenhouse Bell'|d=140,y=90,pr=1.2
+بادمجان گلخانه‌ای|Greenhouse eggplant|Solanum melongena 'Greenhouse'|d=130,y=80
+@gh cucurbit Cucurbitaceae
+خیار|Cucumber|Cucumis sativus|d=65,y=45,pr=.5
+~مارکت‌مور:Marketmore;استریت ایت:Straight Eight;بیت‌آلفا (خیار ایرانی):Beit Alpha (Persian);لمون:Lemon;گرکین:Gherkin
+خیار گلخانه‌ای|Greenhouse cucumber|Cucumis sativus 'Greenhouse'|d=60,y=150,pr=.6
+خیار ارمنی|Armenian cucumber|Cucumis melo var. flexuosus|d=75,y=30
+خربزه|Melon|Cucumis melo|d=100,y=30
+~کانتالوپ:Cantaloupe;هانی‌دیو:Honeydew;گالیا:Galia;شارانته:Charentais;پیل دو ساپو:Piel de Sapo;کاسابا:Casaba;خاتونی:Khatooni
+هندوانه|Watermelon|Citrullus lanatus|d=95,y=40,pr=.25
+~کریمسون سوییت:Crimson Sweet;شوگر بیبی:Sugar Baby;چارلستون گری:Charleston Gray;بلک دایموند:Black Diamond;یلو دال:Yellow Doll
+هندوانه ابوجهل|Colocynth|Citrullus colocynthis|d=110,y=8,pr=.5,dr=.95
+کدو حلوایی|Pumpkin|Cucurbita pepo|d=110,y=30
+~شوگر پای:Sugar Pie;اسپاگتی:Spaghetti;آکورن:Acorn
+کدوی مسمایی|Butternut squash|Cucurbita moschata|d=110,y=35
+کدوی بزرگ|Giant pumpkin|Cucurbita maxima|d=120,y=40
+~هوبارد:Hubbard;اتلانتیک جاینت:Atlantic Giant;کابوچا:Kabocha
+کدو سبز|Zucchini|Cucurbita pepo 'Zucchini'|d=55,y=35,pr=.6
+کدوی مسما|Crookneck squash|Cucurbita pepo 'Crookneck'|d=60,y=30
+کدو قلیانی|Bottle gourd|Lagenaria siceraria|d=100,y=40
+کدو تلخ|Bitter melon|Momordica charantia|d=90,y=15,pr=1.2
+لوفا|Luffa|Luffa aegyptiaca|d=130,y=15
+کدوی تیزدار|Ridge gourd|Luffa acutangula|d=110,y=15
+کدوی مار|Snake gourd|Trichosanthes cucumerina|d=110,y=20
+کدو خاکستری|Ash gourd|Benincasa hispida|d=130,y=40
+چایوت|Chayote|Sechium edule|life=p,juv=1,yrs=10,d=200,y=30,tm=2
+خیار مکزیکی|Cucamelon|Melothria scabra|d=85,y=10,pr=4
+خیار شاخدار|Horned melon|Cucumis metuliferus|d=110,y=12,pr=3
+خیار هندی (گرکین هندی)|West Indian gherkin|Cucumis anguria|d=70,y=12
+کوکسینیا (کدو آیوی)|Ivy gourd|Coccinia grandis|life=p,juv=1,yrs=5,d=180,y=15
+کدوی نوک‌تیز|Pointed gourd|Trichosanthes dioica|life=p,juv=1,yrs=5,d=170,y=15
+@gh leafy Asteraceae
+کاهوی هیدروپونیک|Hydroponic lettuce|Lactuca sativa 'Hydroponic'|d=40,y=60,pr=1.4
+@gh herb-warm Lamiaceae
+ریحان هیدروپونیک|Hydroponic basil|Ocimum basilicum 'Hydroponic'|d=40,y=50,pr=4
+@gh strawberry Rosaceae
+توت‌فرنگی گلخانه‌ای|Greenhouse strawberry|Fragaria × ananassa 'Greenhouse'|d=110,y=40,pr=4

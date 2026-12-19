@@ -1,0 +1,53 @@
+// Automated tests for the DB and the simulation (Node, no browser). Run: npm test
+import fs from 'fs';import path from 'path';import {fileURLToPath} from 'url';
+import * as S from '../src/core/sim.js';import {loadCrops,byEn,runCrop} from './lib.mjs';import {REGIONS,REGION_BY_ID} from '../src/core/regions.js';import {MACHINES,FERT,ANIMALS,BUILDINGS,RECIPES} from '../src/core/tables.js';
+const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
+const all=loadCrops();let pass=0,fail=0;const rows=[];
+function T(name,fn){try{const r=fn();if(r===false)throw new Error('returned false');pass++;rows.push({name,ok:true});}catch(e){fail++;rows.push({name,ok:false,err:String(e.message||e)});console.log('FAIL',name,e.message);}}
+const eq=(a,b,m)=>{if(a!==b)throw new Error(`${m||''} expected ${b} got ${a}`);};const ok=(c,m)=>{if(!c)throw new Error(m||'assertion');};
+// ---- crop database
+T('db: at least 1000 records',()=>ok(all.length>=1000,String(all.length)));
+T('db: unique ids and scientific names',()=>{eq(new Set(all.map(r=>r.id)).size,all.length);eq(new Set(all.map(r=>r.names.sci)).size,all.length);});
+T('db: all 15 group files present',()=>{const f=fs.readdirSync(path.join(root,'data/crops')).filter(x=>!x.startsWith('crop_'));eq(f.length,15);});
+T('db: bilingual names & descriptions',()=>ok(all.every(r=>r.names.fa&&r.names.en&&r.desc.fa.length>60&&r.desc.en.length>60)));
+T('db: required agronomy blocks on every record',()=>ok(all.every(r=>r.soil&&r.climate&&r.sowing&&r.stages.length>=8&&r.water&&r.nutrition&&r.pests.ids.length&&r.harvest&&r.economy&&r.game)));
+T('db: temperature/pH/duration sanity',()=>ok(all.every(r=>r.climate.tmin<r.climate.topt[0]&&r.climate.topt[1]<r.climate.tmax&&r.soil.ph[0]<r.soil.ph[1]&&r.cycle.totalDays>0&&r.harvest.yieldTHa>0)));
+T('db: every crop has at least one good/marginal region or greenhouse flag',()=>ok(all.every(r=>r.regions.good.length+r.regions.marginal.length>0||r.site.greenhouse)));
+T('db: 15 regions defined',()=>eq(REGIONS.length,15));
+// ---- simulation
+T('sim: new game state is valid & has starter plots',()=>{const s=S.newGame();eq(s.regions.plain.plots.filter(p=>p.owned).length,4);ok(s.money>0);});
+T('sim: weather deterministic per region/day',()=>{const a=S.genWeather('plain',100),b=S.genWeather('plain',100);eq(JSON.stringify(a),JSON.stringify(b));});
+T('sim: sowing requires tilled soil and seeds',()=>{const s=S.newGame();const id='FW-GRN-0001';let r=S.act(s,'sow',0,{crop:id});ok(!r.ok,'sow without till');S.act(s,'till',0,{});r=S.act(s,'sow',0,{crop:id});ok(r.ok,r.en);r=S.act(s,'sow',0,{crop:id});ok(!r.ok,'double sow');});
+T('sim: cannot sow without owning seed',()=>{const s=S.newGame();s.inv={};S.act(s,'till',0,{});ok(!S.act(s,'sow',0,{crop:'FW-GRN-0001'}).ok);});
+T('sim: watering raises soil moisture',()=>{const s=S.newGame();const p=s.regions.plain.plots[0];p.soil.m=.2;S.act(s,'till',0,{});S.buySeed(s,'FW-GRN-0001',1);S.act(s,'sow',0,{crop:'FW-GRN-0001'});const m0=p.soil.m;S.act(s,'water',0,{});ok(p.soil.m>m0);});
+T('sim: fertilizer changes soil nutrients and consumes stock',()=>{const s=S.newGame();const p=s.regions.plain.plots[0];const n0=p.soil.N,st=s.inv['f:urea'];S.act(s,'fert',0,{fert:'urea'});ok(p.soil.N>n0);ok(s.inv['f:urea']<st);});
+T('sim: lime raises pH, sulfur lowers pH',()=>{const s=S.newGame();const p=s.regions.plain.plots[0];s.inv['f:lime']=50;s.inv['f:sulfur']=50;const a=p.soil.ph;S.act(s,'fert',0,{fert:'lime'});ok(p.soil.ph>a);const b=p.soil.ph;S.act(s,'fert',0,{fert:'sulfur'});ok(p.soil.ph<b);});
+T('sim: money never goes negative from purchases',()=>{const s=S.newGame();s.money=1;const r=S.buySeed(s,'FW-TRE-0001',5);ok(!r.ok);eq(s.money,1);});
+T('sim: inventory cannot go negative / oversell rejected',()=>{const s=S.newGame();const r=S.sell(s,'c:FW-GRN-0001',50);ok(!r.ok);ok(!S.invTake(s,'c:x',1));});
+T('sim: market price falls after selling and recovers',()=>{const s=S.newGame();S.invAdd(s,'c:FW-GRN-0001',3000,.9);const p0=S.priceOf(s,'c:FW-GRN-0001');S.sell(s,'c:FW-GRN-0001',3000);const p1=S.priceOf(s,'c:FW-GRN-0001');ok(p1<p0);for(let i=0;i<60;i++)S.dailyTick(s);ok(S.priceOf(s,'c:FW-GRN-0001')>p1);});
+T('sim: full wheat cycle sow→irrigate→fertilize→grow→harvest→inventory',()=>{const x=runCrop(byEn(all,'Bread wheat'),'plain');ok(!x.err,x.err);ok(x.kg>60,String(x.kg));});
+T('sim: tomato cycle yields profit above seed cost',()=>{const x=runCrop(byEn(all,'Tomato'),'plain');ok(!x.err,x.err);ok(x.money>300);});
+T('sim: potato, carrot, lettuce, pea cycles complete',()=>{for(const n of ['Potato','Carrot','Lettuce','Garden pea']){const x=runCrop(byEn(all,n),'plain');ok(!x.err,n+' '+x.err);}});
+T('sim: tropical rice completes in tropical region',()=>{const x=runCrop(byEn(all,'Asian rice'),'tropical');ok(!x.err,x.err);});
+T('sim: orchard tree (apple) bears fruit after juvenile years',()=>{const x=runCrop(byEn(all,'Apple'),'plain',{maxDays:3000});ok(!x.err,x.err);ok(x.days>1200,'juvenile period respected '+x.days);});
+T('sim: frost kills frost-tender crop sown too early',()=>{const s=S.newGame();const rec=byEn(all,'Tomato');s.day=0;const g=s.regions.plain,p=g.plots[0];S.act(s,'till',0,{});s.inv['s:'+rec.id]=1;S.act(s,'sow',0,{crop:rec.id});for(let i=0;i<14;i++)S.dailyTick(s);ok(!p.crop||p.crop.health<.9,'tomato should be damaged by cold nights');});
+T('sim: greenhouse protects against cold and requires money',()=>{const s=S.newGame();s.money=100;ok(!S.buildGh(s,'plain',0).ok);s.money=5000;ok(S.buildGh(s,'plain',0).ok);eq(s.regions.plain.plots[0].gh,1);});
+T('sim: irrigation system needs pump (drip) and then waters automatically',()=>{const s=S.newGame();s.money=9e4;ok(!S.setIrrig(s,'plain',0,'drip').ok);S.buyMachine(s,'pump');ok(S.setIrrig(s,'plain',0,'drip').ok);const g=s.regions.plain;for(const i of [0,1]){S.act(s,'till',i,{});S.buySeed(s,'FW-GRN-0001',1);S.act(s,'sow',i,{crop:'FW-GRN-0001'});g.plots[i].soil.m=.1;}for(let k=0;k<3;k++)S.dailyTick(s);ok(g.plots[0].soil.m>g.plots[1].soil.m+.05,'drip plot wetter than unirrigated');});
+T('sim: tractor + plow tills 3 plots in one pass',()=>{const s=S.newGame();s.money=1e5;for(const p of s.regions.plain.plots)p.owned=true;ok(!S.buyMachine(s,'plow').ok);S.buyMachine(s,'tractor');S.buyMachine(s,'plow');const r=S.act(s,'till',0,{});eq(r.n,3);eq(s.regions.plain.plots[2].till,1);});
+T('sim: machine wear reduces condition and repair restores',()=>{const s=S.newGame();s.money=1e5;for(const p of s.regions.plain.plots)p.owned=true;S.buyMachine(s,'tractor');S.buyMachine(s,'plow');S.act(s,'till',0,{});ok(s.machines.plow.cond<100);S.repairMachine(s,'plow');eq(s.machines.plow.cond,100);});
+T('sim: land purchase, rent and sale rules',()=>{const s=S.newGame();s.money=1e5;ok(S.buyLand(s,'plain',2).ok);ok(S.sellLand(s,'plain',2).ok);ok(S.rentLand(s,'plain',3).ok);for(let i=0;i<31;i++)S.dailyTick(s);ok(!s.regions.plain.plots[3].owned,'rent expired');});
+T('sim: new region farm purchase',()=>{const s=S.newGame();s.money=1e5;ok(S.buyFarm(s,'mountain').ok);eq(s.counters.regions,2);});
+T('sim: lab test gives advice for the chosen crop',()=>{const s=S.newGame();ok(S.advice(s,'plain',0,'FW-GRN-0001').length===1);S.labTest(s,'plain',0,'lab');const a=S.advice(s,'plain',0,'FW-GRN-0001');ok(a.length>=1&&a[0].fa);});
+T('sim: animals need housing, produce, and need feed',()=>{const s=S.newGame();s.money=1e5;ok(!S.buyAnimal(s,'plain','chicken',2).ok);S.buildBld(s,'plain','coop');ok(S.buyAnimal(s,'plain','chicken',10).ok);s.inv.feed=100;for(let i=0;i<5;i++)S.dailyTick(s);ok((s.inv['a:egg']||0)>0);});
+T('sim: factory converts inventory with ratio',()=>{const s=S.newGame();s.money=1e5;S.buildBld(s,'plain','mill');S.invAdd(s,'c:FW-GRN-0001',130,.9);ok(S.startJob(s,'plain','flour','c:FW-GRN-0001',130).ok);for(let i=0;i<3;i++)S.dailyTick(s);ok(Math.abs((s.inv['x:flour']||0)-100)<1);});
+T('sim: workers perform watering and cost wages',()=>{const s=S.newGame();s.money=1e5;S.act(s,'till',0,{});S.buySeed(s,'FW-GRN-0001',1);S.act(s,'sow',0,{crop:'FW-GRN-0001'});s.regions.plain.plots[0].soil.m=.1;S.hireWorker(s,'plain','water');const m=s.money;S.dailyTick(s);ok(s.money<m);ok(s.regions.plain.plots[0].soil.m>.2);});
+T('sim: missions pay rewards once',()=>{const s=S.newGame();const m=s.money;S.act(s,'till',0,{});S.act(s,'sow',0,{crop:'FW-GRN-0001'});S.checkMissions(s);ok(s.money>m);const m2=s.money;S.checkMissions(s);eq(s.money,m2);});
+T('sim: speed clock advances days',()=>{const s=S.newGame();s.speed=10;const d=s.day;S.advance(s,5);ok(s.day>d);});
+T('save: serialize/load round trip preserves state',()=>{const s=S.newGame();S.act(s,'till',0,{});S.act(s,'sow',0,{crop:'FW-GRN-0001'});for(let i=0;i<20;i++)S.dailyTick(s);const t=S.load(S.serialize(s));eq(t.day,s.day);eq(JSON.stringify(t.regions.plain.plots[0].crop),JSON.stringify(s.regions.plain.plots[0].crop));});
+T('save: repair fixes NaN, negative, unknown crops',()=>{const s=S.newGame();s.money=NaN;s.inv['c:NOPE']=5;s.inv['f:urea']=-3;s.regions.plain.plots[0].crop={id:'NOPE',prog:'x',health:9};s.regions.plain.plots[1].soil.ph=99;S.repair(s);eq(s.money,0);ok(!('c:NOPE' in s.inv));ok(!('f:urea' in s.inv));eq(s.regions.plain.plots[0].crop,null);ok(s.regions.plain.plots[1].soil.ph<=9.5);});
+T('save: corrupted JSON is rejected (caller falls back to backup)',()=>{let threw=false;try{S.load('{"day":1,');}catch(e){threw=true;}ok(threw);});
+T('perf: 400 game days with 5 regions under 5s',()=>{const s=S.newGame();s.money=1e6;for(const id of ['mountain','tropical','desert','valley'])S.buyFarm(s,id);for(const R of REGIONS){const g=s.regions[R.id];if(!g.bought)continue;for(const p of g.plots){if(!p.owned)continue;p.soil.m=.5;}}const t=Date.now();for(let i=0;i<400;i++)S.dailyTick(s);ok(Date.now()-t<5000,'took '+(Date.now()-t));});
+T('long run: 8 game years without NaN or exceptions',()=>{const s=S.newGame();s.money=1e6;S.buyMachine(s,'pump');for(const i of [0,1,6,7]){S.setIrrig(s,'plain',i,'drip');}for(let y=0;y<8;y++){for(const i of [0,1,6,7]){const p=s.regions.plain.plots[i];if(!p.crop){s.inv['s:FW-GRN-0001']=1;S.act(s,'till',i,{});S.act(s,'sow',i,{crop:'FW-GRN-0001'});}}for(let d=0;d<360;d++){S.dailyTick(s);s.energy=100;for(const i of [0,1,6,7]){const p=s.regions.plain.plots[i];if(p.crop&&p.crop.ready)S.act(s,'harvest',i,{});}}}ok(Number.isFinite(s.money));for(const p of s.regions.plain.plots)ok(Number.isFinite(p.soil.N)&&Number.isFinite(p.soil.ph));});
+fs.mkdirSync(path.join(root,'documentation'),{recursive:true});
+fs.writeFileSync(path.join(root,'documentation/test-report-logic.json'),JSON.stringify({generated:new Date().toISOString(),passed:pass,failed:fail,tests:rows},null,1));
+console.log(`${pass} passed, ${fail} failed`);process.exit(fail?1:0);

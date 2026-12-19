@@ -1,0 +1,112 @@
+# format:  @group archetype Family   |  fa|en|sci[|k=v,..]  |  ~cultivarFa:cultivarEn;...
+@grain cereal-cool Poaceae
+گندم نان|Bread wheat|Triticum aestivum|d=190,y=5
+~پیشتاز:Pishtaz;سیروان:Sirvan;چمران:Chamran;شیراز:Shiraz;بهار:Bahar;روشن:Roshan;یکورا روخو:Yecora Rojo;سونالیکا:Sonalika;کادنزا:Cadenza;چاینیز اسپرینگ:Chinese Spring
+گندم دوروم|Durum wheat|Triticum durum|d=185,y=4
+~کرونوس:Kronos;سووو:Svevo;سناتوره کاپلی:Senatore Cappelli;کرسو:Creso
+گندم اسپلت|Spelt|Triticum spelta|y=3.2
+گندم امر|Emmer wheat|Triticum dicoccum|y=2.5
+گندم تک‌دانه|Einkorn wheat|Triticum monococcum|y=2
+گندم خراسان (کاموت)|Khorasan wheat (Kamut)|Triticum turgidum subsp. turanicum|y=3
+گندم لهستانی|Polish wheat|Triticum polonicum|y=3
+گندم کوتاه (کلاب)|Club wheat|Triticum compactum|y=4.5
+تریتیکاله|Triticale|× Triticosecale|y=5
+جو|Barley|Hordeum vulgare|d=150,y=4.2
+~گلدن پرامیس:Golden Promise;مورکس:Morex;اپتیک:Optic;ماریس اتر:Maris Otter
+جو دو ردیفه|Two-row barley|Hordeum vulgare subsp. distichon|d=150
+جو شش ردیفه|Six-row barley|Hordeum vulgare subsp. hexastichon|d=150
+جو بدون پوشینه|Hull-less barley|Hordeum vulgare var. nudum|d=150,y=3.5
+چاودار|Rye|Secale cereale|y=3.8,tm=-25
+~پتکوس:Petkus;دانکوفسکی:Dankowskie
+یولاف|Oat|Avena sativa|d=140,y=3.5
+یولاف شنی|Sand oat|Avena strigosa|y=2.5
+یولاف برهنه|Naked oat|Avena nuda|y=2.8
+علف قناری (دانه قناری)|Canary grass|Phalaris canariensis|y=2
+@grain cereal-warm Poaceae
+ذرت دندان‌اسبی|Dent corn|Zea mays var. indentata|d=150,y=10
+ذرت سخت|Flint corn|Zea mays var. indurata|d=140,y=6
+ذرت بوداده|Popcorn|Zea mays var. everta|d=125,y=4
+ذرت آردی|Flour corn|Zea mays var. amylacea|d=140,y=5
+ذرت مومی|Waxy corn|Zea mays var. ceratina|d=135,y=6
+ذرت آبی هوپی|Hopi blue corn|Zea mays 'Hopi Blue'|d=130,y=3
+سورگوم دانه‌ای|Grain sorghum|Sorghum bicolor subsp. bicolor|d=120,y=5,dr=.85
+سورگوم شیرین|Sweet sorghum|Sorghum bicolor var. saccharatum|d=140,y=40,p=.05,dr=.8
+جاروی ذرت|Broomcorn|Sorghum bicolor var. technicum|y=2
+ارزن مرواریدی|Pearl millet|Pennisetum glaucum|d=95,y=2,dr=.95,tm=8
+ارزن دم‌روباهی|Foxtail millet|Setaria italica|d=85,y=2,dr=.9
+ارزن معمولی|Proso millet|Panicum miliaceum|d=75,y=2.2,dr=.9
+ارزن انگشتی|Finger millet|Eleusine coracana|d=110,y=2.2
+ارزن ژاپنی|Japanese barnyard millet|Echinochloa esculenta|d=70,y=2.5
+ارزن هندی|Indian barnyard millet|Echinochloa frumentacea|d=75,y=1.8
+ارزن کوچک|Little millet|Panicum sumatrense|d=80,y=1.2
+ارزن کودو|Kodo millet|Paspalum scrobiculatum|d=100,y=1.5
+ارزن قهوه‌ای|Browntop millet|Urochloa ramosa|d=65,y=1.4
+فونیو|Fonio|Digitaria exilis|d=95,y=.9
+تف|Teff|Eragrostis tef|d=100,y=1.5
+اشک ایوب|Job's tears|Coix lacryma-jobi|d=150,y=2.5
+@grain rice Poaceae
+برنج آسیایی|Asian rice|Oryza sativa|d=140
+~هاشمی:Hashemi;طارم:Tarom;دم‌سیاه:Domsiah;صدری:Sadri;علی‌کاظمی:Ali Kazemi;بسمتی:Basmati;یاسمین:Jasmine;آربوریو:Arborio;کارنارولی:Carnaroli;کوشی‌هیکاری:Koshihikari;کالروز:Calrose;آی‌آر ۶۴:IR64
+برنج چسبناک|Glutinous rice|Oryza sativa var. glutinosa|d=135,y=3.5
+برنج سیاه|Black rice|Oryza sativa 'Forbidden'|d=145,y=3,p=2
+برنج آفریقایی|African rice|Oryza glaberrima|d=120,y=2.5
+@grain aquatic Poaceae
+برنج وحشی|Wild rice|Zizania palustris|y=1,p=8,d=120,tm=0,to=15-26
+@grain pseudo Amaranthaceae
+کینوا|Quinoa|Chenopodium quinoa|d=130
+~تی‌تی‌کاکا:Titicaca;رگالونا:Regalona;چری وانیلا:Cherry Vanilla;تموکو:Temuco
+کانیوا|Cañihua|Chenopodium pallidicaule|d=120,y=1.2,tm=-8
+تاج‌خروس دانه‌ای|Grain amaranth|Amaranthus cruentus|d=110,y=2
+آمارانت دم‌روباهی|Love-lies-bleeding|Amaranthus caudatus|d=115,y=1.8
+آمارانت ماینر|Prince-of-Wales feather|Amaranthus hypochondriacus|d=110,y=2.2
+@grain pseudo Polygonaceae
+گندم سیاه|Buckwheat|Fagopyrum esculentum|d=85,y=1.2
+گندم سیاه تاتاری|Tartary buckwheat|Fagopyrum tataricum|d=95,y=1.5,tm=-8
+@grain pseudo Lamiaceae
+چیا|Chia|Salvia hispanica|d=120,y=1,p=3
+
+@legume legume-cool Fabaceae
+نخود فرنگی|Garden pea|Pisum sativum|d=90,y=3
+~آلاسکا:Alaska;لیتل مارول:Little Marvel;گرین ارو:Green Arrow;ساگار اسنپ:Sugar Snap;واندو:Wando;لینکلن:Lincoln;کلوان واندر:Kelvedon Wonder
+نخود علوفه‌ای|Field pea|Pisum sativum subsp. arvense|d=105,y=2.5
+باقلا|Faba bean|Vicia faba|d=150,y=3
+~آگوادولسه:Aguadulce;ویندزور:Windsor;ساتن:The Sutton
+عدس|Lentil|Lens culinaris|d=105,y=1.5
+~لیرد:Laird;استون:Eston;لوپوی:Le Puy;بلوگا:Beluga
+نخود|Chickpea|Cicer arietinum|d=120,y=1.5,dr=.8
+~کابلی:Kabuli;دسی:Desi
+ماشک معمولی|Common vetch|Vicia sativa|y=2
+ماشک کرکی|Hairy vetch|Vicia villosa|y=1.8,fr=.9
+ماشک ناربن|Narbon vetch|Vicia narbonensis|y=2
+ماشک تلخ|Bitter vetch|Vicia ervilia|y=1.8,dr=.8
+خلر|Grass pea|Lathyrus sativus|y=2,dr=.9
+لوپین سفید|White lupin|Lupinus albus|y=3,ph=5.5-7
+لوپین برگ‌باریک|Narrow-leafed lupin|Lupinus angustifolius|y=2.5,ph=5-7
+لوپین زرد|Yellow lupin|Lupinus luteus|y=2.5,ph=5-6.5
+ترمس آندی (تارووی)|Andean lupin (Tarwi)|Lupinus mutabilis|y=2,tm=-3
+@legume legume-warm Fabaceae
+لوبیا|Common bean|Phaseolus vulgaris|d=100,y=2.2
+~چیتی:Pinto;قرمز:Red kidney;سفید:Navy (white);سیاه:Black turtle;گریت نورترن:Great Northern;بورلوتی:Borlotti;کانلینی:Cannellini;فلاژوله:Flageolet;آناسازی:Anasazi
+لوبیای لیما|Lima bean|Phaseolus lunatus|d=120,y=1.8
+لوبیای تپاری|Tepary bean|Phaseolus acutifolius|d=75,y=1.2,dr=.95
+لوبیای شاخه‌دار|Runner bean|Phaseolus coccineus|d=110,y=1.8,tm=0,to=15-24
+لوبیا چشم‌بلبلی|Cowpea|Vigna unguiculata|d=90,y=1.8,dr=.8
+~کالیفرنیا بلک‌آی:California Blackeye;زیپر کریم:Zipper Cream;پرپل هال:Purple Hull
+ماش|Mung bean|Vigna radiata|d=75,y=1.1
+ماش سیاه|Black gram|Vigna mungo|d=85,y=.9
+لوبیای آزوکی|Adzuki bean|Vigna angularis|d=100,y=1.5
+لوبیای برنجی|Rice bean|Vigna umbellata|d=110,y=1.2
+لوبیای موت|Moth bean|Vigna aconitifolia|d=70,y=.7,dr=.95
+سویا|Soybean|Glycine max|d=120,y=3
+~ویلیامز:Williams;کلارک:Clark;هاروسوی:Harosoy;ادامامه:Edamame
+بادام‌زمینی|Peanut|Arachis hypogaea|d=135,y=3.5,pr=1.2,so=sand
+~ویرجینیا:Virginia;رانر:Runner;اسپانیش:Spanish;والنسیا:Valencia
+نخود کبوتری|Pigeon pea|Cajanus cajan|d=160,y=1.5,dr=.85
+لوبیای هیاسنتی|Hyacinth bean|Lablab purpureus|d=120,y=1.5
+لوبیای بالدار|Winged bean|Psophocarpus tetragonolobus|d=150,y=2
+لوبیای شمشیری|Jack bean|Canavalia ensiformis|d=170,y=2
+لوبیای مخملی|Velvet bean|Mucuna pruriens|d=180,y=2
+گوار|Guar|Cyamopsis tetragonoloba|d=100,y=1.2,dr=.95,pr=.9
+نخود اسبی هندی|Horse gram|Macrotyloma uniflorum|d=110,y=.9,dr=.95
+بادام‌زمینی بامبارا|Bambara groundnut|Vigna subterranea|d=130,y=1.2,dr=.85
+لوبیای شمشیری ژاپنی|Sword bean|Canavalia gladiata|d=160,y=1.8

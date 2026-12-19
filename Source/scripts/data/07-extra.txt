@@ -1,0 +1,114 @@
+@grain cereal-cool Poaceae
+گندم اتیوپیایی|Ethiopian wheat|Triticum aethiopicum|y=2.5
+گندم تیموفیف|Timopheev's wheat|Triticum timopheevii|y=2.8
+یولاف قرمز|Red oat|Avena byzantina|y=3.2
+@grain cereal-warm Poaceae
+فونیوی سیاه|Black fonio|Digitaria iburua|d=100,y=.8
+سورگوم دورا|Durra sorghum|Sorghum bicolor 'Durra'|d=125,y=4,dr=.9
+@grain rice Poaceae
+برنج قرمز|Red rice|Oryza sativa 'Red Cargo'|d=145,y=3.5,p=1.2
+@grain aquatic Poaceae
+برنج وحشی چینی|Manchurian wild rice|Zizania latifolia|y=6,pr=1.5,d=200
+@grain pseudo Amaranthaceae
+هوآوتزونتل|Huauzontle|Chenopodium berlandieri subsp. nuttalliae|d=110,y=1.5
+@legume legume-cool Fabaceae
+نخود حبشی|Abyssinian pea|Pisum sativum var. abyssinicum|y=1.6
+باقلا ریز (تیک‌بین)|Tick bean|Vicia faba var. minor|y=3
+ماشک قرمز|Red pea|Lathyrus cicera|y=1.5
+ترمس|Lupin (Egyptian)|Lupinus termis|y=2.2,dr=.7
+@legume legume-warm Fabaceae
+لوبیای ساله|Year-long bean|Phaseolus dumosus|d=150,y=1.4
+لوبیای یام آفریقایی|African yam bean|Sphenostylis stenocarpa|d=170,y=1.2
+لوبیای مارامای|Marama bean|Tylosema esculentum|d=200,y=.8,dr=.98
+بادام‌زمینی کرستینگ|Kersting's groundnut|Macrotyloma geocarpum|d=110,y=.8
+سویای سیاه|Black soybean|Glycine max 'Black'|d=125,y=2.5,p=1.1
+لوبیای ژاپنی (نتو)|Natto soybean|Glycine max 'Natto'|d=110,y=2.2,p=1.4
+@tree tree-pome Rosaceae
+زالزالک ایرانی|Azarole|Crataegus azarolus|y=10,pr=1.5,tm=-25
+زالزالک معمولی|Common hawthorn|Crataegus monogyna|y=6,pr=1.2,tm=-30
+ازگیل سنگی (به‌ژاپنی)|Flowering quince|Chaenomeles speciosa|y=8,pr=1.2,tm=-28
+اشنه (ویتالیا)|Service tree|Sorbus domestica|y=6,pr=2,tm=-25,juv=8
+زبان‌گنجشک (سرخ‌ولیک)|Rowan|Sorbus aucuparia|y=5,pr=1,tm=-40
+@tree tree-stone Rosaceae
+آلوی ژاپنی (اومه)|Japanese apricot|Prunus mume|y=10,pr=3,tm=-18
+آلو بخارا (زرد)|Mirabelle plum|Prunus domestica subsp. syriaca|y=14,pr=1.5
+@tree tree-subtrop Ebenaceae
+خرمالوی وحشی (لوتوس)|Date plum|Diospyros lotus|y=10,pr=1.5,tm=-20
+@tree tree-trop Myrtaceae
+جامون (آلوی جاوا)|Jamun|Syzygium cumini|y=15,pr=1,tm=0
+پیتانگا (گیلاس سورینام)|Pitanga|Eugenia uniflora|y=8,pr=2,tm=-3
+@tree tree-trop Moraceae
+جک‌فروت|Jackfruit|Artocarpus heterophyllus|y=25,pr=.7,tm=8,juv=4
+نان‌میوه|Breadfruit|Artocarpus altilis|y=20,pr=.6,tm=12
+@tree tree-trop Oxalidaceae
+کارامبولا|Starfruit|Averrhoa carambola|y=18,pr=1.5,tm=4
+@tree tree-trop Fabaceae
+تمر هندی|Tamarind|Tamarindus indica|y=8,pr=1.6,tm=2,dr=.9,juv=6
+@tree tree-trop Clusiaceae
+مانگوستین|Mangosteen|Garcinia mangostana|y=6,pr=4,tm=12,juv=8,lt=partial
+@tree tree-trop Anacardiaceae
+آمبارلا (آلوی هندی)|Ambarella|Spondias dulcis|y=14,pr=1,tm=8
+@tree tree-trop Sapotaceae
+مامی‌سابوت|Mamey sapote|Pouteria sapota|y=10,pr=2.5,tm=2,juv=5
+@tree tree-trop Apocynaceae
+آلوی ناتال|Natal plum|Carissa macrocarpa|y=6,pr=2,tm=-3,m=shrub,f=Apocynaceae
+@tree tree-trop Rutaceae
+ساپوت سفید|White sapote|Casimiroa edulis|y=12,pr=2.2,tm=-4
+@tree tree-trop Bromeliaceae
+گوجه درختی|Tree tomato|Solanum betaceum|y=20,pr=1.5,tm=0,to=15-26,juv=2,yrs=10,f=Solanaceae
+@fruit shrub-fruit Solanaceae
+غوره فرنگی (فیزالیس)|Cape gooseberry|Physalis peruviana|y=15,pr=3.5,tm=0,to=15-26,life=p,juv=0
+@fruit shrub-fruit Rosaceae
+تمشک شمالی (برامبل)|Bramble|Rubus ulmifolius|y=6,pr=2.5
+گیلاس هندی (شیرین‌سیب)|Sour cherry (dwarf)|Prunus fruticosa|y=6,pr=2,tm=-40
+@fruit shrub-fruit Ericaceae
+توت‌ارس (آرکتوستافیلوس)|Bearberry|Arctostaphylos uva-ursi|y=2,pr=8,tm=-40,ph=4.5-6
+@fruit shrub-fruit Schisandraceae
+شیساندرا|Schisandra|Schisandra chinensis|y=4,pr=14,m=vine,tm=-35
+@fruit shrub-fruit Moraceae
+توت درختی کاغذی|Paper mulberry fruit|Broussonetia papyrifera|y=8,pr=1.2,tm=-20
+@fruit vine Passifloraceae
+پاسیفلورای زرد|Yellow passion fruit|Passiflora edulis f. flavicarpa|y=20,pr=2,m=vine,juv=1,tm=5
+@fruit tropical-herb Cucurbitaceae
+خیار گاک|Gac fruit|Momordica cochinchinensis|y=10,pr=5,m=vine,d=220
+@nut tree-nut-temp Betulaceae
+فندق ترکی|Turkish hazel|Corylus colurna|y=2,pr=4,tm=-30
+فندق درشت|Filbert|Corylus maxima|y=2.5,pr=6
+@nut tree-nut-temp Juglandaceae
+گردوی خاکستری (باتر‌نات)|Butternut|Juglans cinerea|y=1.5,pr=4,tm=-35
+هیکوری پوست‌کنده|Shagbark hickory|Carya ovata|y=1.2,pr=6,tm=-35
+@nut tree-nut-temp Fagaceae
+شاه‌بلوط چینی|Chinese chestnut|Castanea mollissima|y=3,pr=4.2,tm=-28
+@nut tree-nut-warm Rosaceae
+بادام تلخ|Bitter almond|Prunus dulcis var. amara|y=2,pr=8
+@nut tree-trop Burseraceae
+بادام پیلی|Pili nut|Canarium ovatum|y=2,pr=12,tm=12
+@nut tree-trop Malvaceae
+بادام کوکوی (کولا)|Kola nut|Cola nitida|y=1.5,pr=5,tm=12,juv=6
+@veg leafy Asteraceae
+کاهوی ساقه‌ای (سلتوس)|Celtuce|Lactuca sativa var. angustana|d=80,y=25,pr=.9
+@veg leafy Brassicaceae
+کلم‌شاخه‌ای ایتالیایی (ریپینی)|Broccoli raab|Brassica rapa subsp. rapa 'Rapini'|d=50,y=10,pr=1.4
+گیاه ساحلی (کلم دریایی)|Sea kale|Crambe maritima|life=p,d=300,y=8,pr=3,juv=2,yrs=8,tm=-15
+@veg leafy Apiaceae
+کرفس چینی|Chinese celery|Apium graveolens var. secalinum|d=80,y=22,pr=1
+@veg cucurbit Cucurbitaceae
+کدوی برگ‌انجیری|Fig-leaf gourd|Cucurbita ficifolia|d=130,y=35,tm=2,to=15-26
+هندوانه ترشی (سیترون)|Citron melon|Citrullus lanatus var. citroides|d=100,y=40,pr=.15
+کایگوا|Caigua|Cyclanthera pedata|d=140,y=15,pr=1.5,tm=2,to=16-26
+@veg fruitveg Solanaceae
+تمشک باغی (گاردن‌هاکلبری)|Garden huckleberry|Solanum scabrum|d=110,y=20,pr=1.2
+فلفل پاپریکا|Paprika pepper|Capsicum annuum 'Paprika'|d=150,y=15,pr=2.2
+@arom herb-med Lamiaceae
+نعناع آبی|Water mint|Mentha aquatica|y=8,pr=3
+نعناع آناناسی|Pineapple mint|Mentha suaveolens 'Variegata'|y=7,pr=4
+@arom herb-warm Lamiaceae
+ریحان تایلندی گرم|Holy basil (Kaphrao)|Ocimum tenuiflorum 'Kaphrao'|life=a,d=90,y=7,pr=6
+@med med-perennial Lamiaceae
+نعناع هندی (پونه کوهی)|Betel mint|Mentha arvensis|y=8,pr=3
+@med med-perennial Asteraceae
+گل کاسنی دارویی|Chicory flower|Cichorium intybus 'Flower'|y=2,pr=3
+@oil oil-cool Brassicaceae
+کلزای بهاره|Spring canola|Brassica napus 'Spring'|d=110,y=2.2,pr=.55,ss=0
+@oil oil-warm Asteraceae
+آفتابگردان چیپسی|High-oleic sunflower|Helianthus annuus 'High Oleic'|d=125,y=2.5,pr=.7

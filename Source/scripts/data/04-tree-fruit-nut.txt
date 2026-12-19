@@ -1,0 +1,203 @@
+@tree tree-pome Rosaceae
+سیب|Apple|Malus domestica
+~فوجی:Fuji;گالا:Gala;گلدن دلیشس:Golden Delicious;رد دلیشس:Red Delicious;گرنی اسمیت:Granny Smith;برابرن:Braeburn;جوناگولد:Jonagold;هانی‌کریسپ:Honeycrisp;پینک لیدی:Pink Lady;مک‌اینتاش:McIntosh;شفیع‌آبادی:Shafi-Abadi;گلاب کهنز:Golab Kohanz
+گلابی|European pear|Pyrus communis
+~آنژو:Anjou;بارتلت:Bartlett;کنفرانس:Conference;بوسک:Bosc;کومیس:Comice;دوشس:Duchesse
+گلابی آسیایی (نشی)|Asian pear|Pyrus pyrifolia|chill=500,juv=4
+~نیجیسیکی:Nijisseiki;هوسوئی:Hosui
+به|Quince|Cydonia oblonga|y=18,juv=4,pr=.8,tm=-26
+~اصفهان:Isfahan;پرتغالی:Portugal
+ازگیل ژاپنی|Loquat|Eriobotrya japonica|tm=-10,to=15-28,juv=3,y=20,pr=1.2,chill=0,m=tree
+ازگیل|Medlar|Mespilus germanica|y=10,juv=5,pr=1.5
+سیب وحشی (کرب‌اپل)|Crabapple|Malus sylvestris|y=12,pr=.4,juv=5
+@tree tree-stone Rosaceae
+هلو|Peach|Prunus persica|y=25
+~البرتا:Elberta;ردهیون:Redhaven;ریچ‌ماید:Richmaid;زعفرانی:Zaferani
+شلیل|Nectarine|Prunus persica var. nucipersica|y=22,pr=1.1
+~فانتازیا:Fantasia;ردگلد:Red Gold
+زردآلو|Apricot|Prunus armeniaca|y=15,pr=1.3,chill=700
+~قیسی:Ghaysi;شاهرودی:Shahrudi;مجیدی:Majidi;هارکوت:Harcot;مورپارک:Moorpark
+آلو|European plum|Prunus domestica|y=18
+~سانتا روزا:Santa Rosa;استنلی:Stanley;گرین‌گیج:Greengage;ویکتوریا:Victoria
+آلوی ژاپنی|Japanese plum|Prunus salicina|y=22
+گوجه سبز|Cherry plum|Prunus cerasifera|y=15,pr=.8,juv=3
+آلبالو|Sour cherry|Prunus cerasus|y=10,pr=1.2,tm=-30
+~مونت‌مورنسی:Montmorency;مورلو:Morello
+گیلاس|Sweet cherry|Prunus avium|y=8,pr=2,tm=-27
+~بینگ:Bing;استلا:Stella;لاپینز:Lapins;ریچارد:Rainier;مشهد:Mashhad
+هلوی بروگنون (شلیل قرمز)|Almond-peach hybrid|Prunus × persicoides|y=12,pr=1.4
+بادام کوهی|Wild almond|Prunus scoparia|y=1.2,pr=6,dr=.95
+@tree tree-subtrop Rutaceae
+پرتقال|Sweet orange|Citrus × sinensis|y=35,pr=.45,tm=-5
+~واشنگتن ناول:Washington Navel;والنسیا:Valencia;تامسون:Thomson;مالتی:Maltese;خون‌آلود (مورو):Moro Blood
+نارنگی|Mandarin|Citrus reticulata|y=30,pr=.6
+~ساتسوما:Satsuma;کلمانتین:Clementine;کینو:Kinnow;پونکان:Ponkan
+لیمو ترش|Lemon|Citrus × limon|y=30,pr=.7
+~اورکا:Eureka;لیزبون:Lisbon;مایر:Meyer
+لیموترش بومی|Key lime|Citrus × aurantiifolia|y=20,pr=1,tm=0
+گریپ‌فروت|Grapefruit|Citrus × paradisi|y=40,pr=.5
+~مارش:Marsh;روبی:Ruby Red
+پرتقال تلخ (نارنج)|Bitter orange|Citrus × aurantium|y=25,pr=.5,tm=-8
+بالنگ|Citron|Citrus medica|y=15,pr=1.2
+پوملو|Pomelo|Citrus maxima|y=30,pr=.8,tm=2
+کامکوات|Kumquat|Citrus japonica|y=15,pr=2.5,tm=-10
+لیموی ازبکی (یوزو)|Yuzu|Citrus junos|y=12,pr=4,tm=-12
+@tree tree-subtrop Oleaceae
+زیتون|Olive|Olea europaea|y=8,pr=1,sa=6,dr=.9,tm=-12,juv=5,yrs=200
+~کورونیکی:Koroneiki;آربکینا:Arbequina;مانزانیلا:Manzanilla;زرد:Zard;روغنی:Roghani;کالاماتا:Kalamata
+@tree tree-subtrop Moraceae
+انجیر|Common fig|Ficus carica|y=14,pr=1.8,dr=.8,juv=3
+~استهبان:Estahban;کادوتا:Kadota;براون تورکی:Brown Turkey;میشن:Mission;سبز:Sabz
+توت سفید|White mulberry|Morus alba|y=20,pr=.7,tm=-25,juv=3
+توت سیاه|Black mulberry|Morus nigra|y=15,pr=1.6,tm=-20,juv=4
+توت قرمز|Red mulberry|Morus rubra|y=12,pr=1.5,tm=-25
+@tree tree-subtrop Lythraceae
+انار|Pomegranate|Punica granatum|y=20,pr=1.1,dr=.85,sa=6
+~ملس ساوه:Malas Saveh;شیشه‌کب:Sheesheh-Kab;رباب نیریز:Rabab Neyriz;ولفلاک:Wonderful;ترش:Torsh
+@tree tree-subtrop Ebenaceae
+خرمالو|Persimmon|Diospyros kaki|y=25,pr=1,tm=-15
+~فویو:Fuyu;هاچیا:Hachiya;شارون:Sharon
+خرمالوی آمریکایی|American persimmon|Diospyros virginiana|y=10,pr=1.5,tm=-30
+@tree tree-subtrop Rhamnaceae
+عناب|Jujube|Ziziphus jujuba|y=12,pr=3,tm=-28,dr=.9,juv=3
+کنار|Indian jujube|Ziziphus mauritiana|y=15,pr=1.2,tm=-3
+@tree tree-subtrop Anacardiaceae
+فلفل درختی|Pink peppercorn|Schinus molle|y=3,pr=8
+@tree tree-subtrop Fabaceae
+خرنوب|Carob|Ceratonia siliqua|y=6,pr=.5,dr=.95,tm=-7
+@tree tree-subtrop Malvaceae
+بایوباب|Baobab|Adansonia digitata|y=4,pr=2,dr=.98,tm=4,juv=8,yrs=300
+@tree tree-trop Anacardiaceae
+انبه|Mango|Mangifera indica|y=15,pr=.9
+~کنت:Kent;تامی اتکینز:Tommy Atkins;آلفونسو:Alphonso;کیت:Keitt
+بادام هندی (کاجو)|Cashew|Anacardium occidentale|y=1.2,pr=6,dr=.8
+@tree tree-trop Musaceae
+موز|Banana|Musa acuminata|y=40,pr=.5,m=palm,life=t,juv=1,yrs=15,d=330,tm=12,sr=1800
+~کاوندیش:Cavendish;گروس میشل:Gros Michel;لیدی فینگر:Lady Finger
+موز پخت (پلانتین)|Plantain|Musa paradisiaca|y=15,pr=.4,m=palm,juv=1,yrs=15,d=360,tm=12,sr=1800
+@tree tree-trop Caricaceae
+پاپایا|Papaya|Carica papaya|y=60,pr=.5,juv=1,yrs=6,tm=10,m=palm,d=270
+@tree tree-trop Lauraceae
+آووکادو|Avocado|Persea americana|y=12,pr=2,tm=-3,to=18-30
+~هس:Hass;فوئرته:Fuerte;بیکن:Bacon;زوتانو:Zutano
+@tree tree-trop Myrtaceae
+گواوا|Guava|Psidium guajava|y=25,pr=.7,juv=2,tm=-2
+گواوای آناناسی|Pineapple guava|Acca sellowiana|y=10,pr=2,tm=-10,to=15-26
+جامبو (سیب آبی)|Rose apple|Syzygium jambos|y=12,pr=1.5
+جابوتیکابا|Jabuticaba|Plinia cauliflora|y=6,pr=4,juv=8
+@tree tree-trop Annonaceae
+آنونا (سوسپ)|Soursop|Annona muricata|y=12,pr=1.5
+شیرینی‌سیب (چریمویا)|Cherimoya|Annona cherimola|y=14,pr=2.5,tm=-2,to=18-28
+@tree tree-trop Sapindaceae
+لیچی|Lychee|Litchi chinensis|y=8,pr=3,tm=0
+رامبوتان|Rambutan|Nephelium lappaceum|y=10,pr=2.5
+لانگان|Longan|Dimocarpus longan|y=9,pr=2.2,tm=-2
+@tree tree-trop Sapotaceae
+سابوتا (چیکو)|Sapodilla|Manilkara zapota|y=12,pr=1.2
+@tree tree-trop Passifloraceae
+پاسیفلورا|Passion fruit|Passiflora edulis|m=vine,juv=1,yrs=6,y=15,pr=2.5,tm=2,d=240
+@tree tree-trop Malvaceae
+کاکائو|Cacao|Theobroma cacao|y=1,pr=4,juv=4,yrs=40,ph=5.5-7.5,lt=partial,tm=15
+دوریان|Durian|Durio zibethinus|y=10,pr=3,tm=10
+@tree tree-trop Rubiaceae
+قهوه عربیکا|Arabica coffee|Coffea arabica|y=1.5,pr=4,juv=3,yrs=30,tm=5,to=18-24,lt=partial
+~بوربن:Bourbon;تیپیکا:Typica;گیشا:Geisha
+قهوه روبوستا|Robusta coffee|Coffea canephora|y=2,pr=2.5,juv=3,yrs=30,tm=10,to=22-30
+@tree tree-trop Euphorbiaceae
+مانیوک درختی|Tree cassava|Manihot glaziovii|y=10,pr=.2
+@tree palm Arecaceae
+خرما|Date palm|Phoenix dactylifera|y=8,pr=2.5,tm=-8
+~مضافتی:Mazafati;زاهدی:Zahedi;کبکاب:Kabkab;مجهول:Medjool;دگله نور:Deglet Noor;پیارم:Piarom
+نارگیل|Coconut|Cocos nucifera|y=6,pr=.6,tm=10,sa=10,fr=0,d=360
+نخل روغنی|Oil palm|Elaeis guineensis|y=20,pr=.7,tm=12,sr=143,d=330
+نخل سنتی (آساهی)|Açaí palm|Euterpe oleracea|y=6,pr=2,tm=12
+نخل میوه هلو (پوپونها)|Peach palm|Bactris gasipaes|y=10,pr=.9,tm=12
+@tree vine Vitaceae
+انگور|Grape|Vitis vinifera|y=15
+~عسکری:Askari;یاقوتی:Yaghooti;رشه:Rasheh;سلطانی (بی‌دانه):Sultana (Thompson Seedless);کاردینال:Cardinal;شاردونه:Chardonnay;کابرنه سووینیون:Cabernet Sauvignon;مرلو:Merlot;شیراز:Shiraz (Syrah);پینو نوار:Pinot Noir;ریسلینگ:Riesling;مسکت:Muscat
+انگور آمریکایی|Fox grape|Vitis labrusca|y=10,pr=.9,tm=-28
+~کنکورد:Concord;نیاگارا:Niagara
+@tree vine Actinidiaceae
+کیوی|Kiwifruit|Actinidia deliciosa|y=25,pr=1.4,tm=-12,juv=3
+~هیوارد:Hayward;برونو:Bruno
+کیوی طلایی|Golden kiwifruit|Actinidia chinensis|y=20,pr=2.5,tm=-10
+کیوی بری|Hardy kiwi|Actinidia arguta|y=12,pr=4,tm=-30
+@fruit shrub-fruit Ericaceae
+بلوبری|Highbush blueberry|Vaccinium corymbosum|ph=4.5-5.5,so=acidic
+~دوک:Duke;بلوکراپ:Bluecrop;جرسی:Jersey
+بلوبری خرگوشی|Rabbiteye blueberry|Vaccinium virgatum|ph=4.5-5.5,so=acidic
+بلوبری کم‌ارتفاع|Lowbush blueberry|Vaccinium angustifolium|ph=4.2-5.2,so=acidic,y=5
+کرن‌بری|American cranberry|Vaccinium macrocarpon|ph=4-5.5,so=organic,m=paddy,y=20
+قره‌قات (لینگون‌بری)|Lingonberry|Vaccinium vitis-idaea|ph=4.5-5.5,so=acidic,y=4,tm=-35
+@fruit shrub-fruit Rosaceae
+تمشک قرمز|Red raspberry|Rubus idaeus|y=9
+~هریتیج:Heritage;ویلامت:Willamette
+تمشک سیاه|Black raspberry|Rubus occidentalis|y=7
+شاه‌توت (بلک‌بری)|Blackberry|Rubus fruticosus|y=12,pr=3.5
+~لوگان:Loganberry;مارین:Marionberry;تایبری:Tayberry
+توت‌سنگ (ابری)|Cloudberry|Rubus chamaemorus|y=2,pr=12,tm=-40
+شاه‌توت لوگان|Dewberry|Rubus caesius|y=8
+نسترن وحشی|Rose hip|Rosa canina|y=4,pr=2,tm=-35
+گیلاس تلخ وحشی|Chokecherry|Prunus virginiana|y=6,pr=1.5,tm=-40
+آرونیا (گلابی سیاه)|Aronia (Chokeberry)|Aronia melanocarpa|y=8,pr=2,tm=-35
+سرویس (جونبری)|Juneberry|Amelanchier alnifolia|y=6,pr=3,tm=-40
+@fruit shrub-fruit Grossulariaceae
+انگور فرنگی|Gooseberry|Ribes uva-crispa|y=8,pr=3,tm=-35
+~هیتن‌مکی:Hinnonmaki;اینویکتا:Invicta
+قره‌قات سیاه|Blackcurrant|Ribes nigrum|y=7,pr=2.5,tm=-35
+~بن لومند:Ben Lomond;تیتانیا:Titania
+قره‌قات قرمز|Redcurrant|Ribes rubrum|y=8,pr=3,tm=-35
+@fruit shrub-fruit Adoxaceae
+آقطی|Elderberry|Sambucus nigra|y=6,pr=2.5,tm=-30
+@fruit shrub-fruit Elaeagnaceae
+سنجد|Russian olive|Elaeagnus angustifolia|y=5,pr=1.8,tm=-35,dr=.95,sa=10
+سی‌باکتورن|Sea buckthorn|Hippophae rhamnoides|y=6,pr=4,tm=-40,dr=.9,sa=8,ph=6-8.5
+@fruit shrub-fruit Solanaceae
+گوجی بری (خولان چینی)|Goji berry|Lycium barbarum|y=5,pr=8,tm=-25,dr=.8
+@fruit shrub-fruit Berberidaceae
+زرشک|Barberry|Berberis vulgaris|y=3,pr=10,tm=-30,dr=.8,ph=6-8
+زرشک بی‌دانه|Seedless barberry|Berberis integerrima|y=2.5,pr=14,tm=-30
+@fruit shrub-fruit Cornaceae
+زغال‌اخته|Cornelian cherry|Cornus mas|y=8,pr=2,tm=-30
+@fruit shrub-fruit Caprifoliaceae
+هانی‌بری|Honeyberry|Lonicera caerulea|y=5,pr=6,tm=-45
+@fruit strawberry Rosaceae
+توت‌فرنگی|Garden strawberry|Fragaria × ananassa|y=25
+~کامارا:Camarosa;سلوا:Selva;آلبیون:Albion;سان آندریاس:San Andreas;پاروس:Paros;گاویوتا:Gaviota
+توت‌فرنگی وحشی|Wild strawberry|Fragaria vesca|y=4,pr=8,tm=-25
+توت‌فرنگی ابریشمی|Musk strawberry|Fragaria moschata|y=5,pr=6
+@fruit tropical-herb Bromeliaceae
+آناناس|Pineapple|Ananas comosus|y=45,pr=.6,juv=1,yrs=3,d=480,sr=50000,unit=pl,m=shrub
+@fruit tropical-herb Passifloraceae
+گرانادیلا|Giant granadilla|Passiflora quadrangularis|y=20,pr=1.5,m=vine
+@fruit tropical-herb Cactaceae
+پیتایا (میوه اژدها)|Dragon fruit|Selenicereus undatus|y=18,pr=3,m=vine,tm=3,dr=.8
+انجیر هندی|Prickly pear|Opuntia ficus-indica|y=12,pr=1,m=shrub,dr=.99,tm=-8,sa=6
+@nut tree-nut-temp Juglandaceae
+گردوی ایرانی|Persian walnut|Juglans regia|y=3.5,pr=5
+~چندلر:Chandler;هارتلی:Hartley;فرنور:Franquette;حمیدی (آخرین):Hamedi
+گردوی سیاه|Black walnut|Juglans nigra|y=1.5,pr=2.5
+گردوی آمریکایی (پکان)|Pecan|Carya illinoinensis|y=2.5,pr=8,tm=-22
+@nut tree-nut-temp Betulaceae
+فندق|Hazelnut|Corylus avellana|y=2.5,pr=6,sa=2.5
+~تونده جنتیله:Tonda Gentile;باربرا:Barcelona;ایرانی گیلانی:Gerdooi
+@nut tree-nut-temp Fagaceae
+شاه‌بلوط|Sweet chestnut|Castanea sativa|y=3,pr=4,tm=-25
+شاه‌بلوط ژاپنی|Japanese chestnut|Castanea crenata|y=3,pr=4.5
+بلوط شیرین (ماک)|Holm oak acorn|Quercus ilex|y=2,pr=1.5,dr=.9
+بلوط ایرانی (برودار)|Persian oak acorn|Quercus brantii|y=1.8,pr=2,dr=.85
+@nut tree-nut-warm Rosaceae
+بادام|Almond|Prunus dulcis|y=2.5,pr=7
+~نان‌پاریل:Nonpareil;مامایی:Mamaei;ربیع:Rabie;شاهرودی:Shahrudi;کارمل:Carmel;مارکونا:Marcona
+@nut tree-nut-warm Anacardiaceae
+پسته|Pistachio|Pistacia vera|y=2.5,pr=9
+~اکبری:Akbari;احمدآقایی:Ahmad Aghaei;کله‌قوچی:Kalleh-Ghuchi;فندقی:Fandoghi;کرمان:Kerman;سیرورا:Siirt
+پسته وحشی (بنه)|Terebinth|Pistacia atlantica|y=.8,pr=6,dr=.99,sa=10
+@nut tree-nut-warm Macadamia
+ماکادمیا|Macadamia|Macadamia integrifolia|y=3,pr=8,tm=-4,to=18-28|f=Proteaceae
+@nut tree-nut-warm Pinaceae
+کاج تاجی (کاج مثمر)|Stone pine|Pinus pinea|y=.8,pr=40,dr=.95,tm=-15,juv=12
+@nut tree-trop Lecythidaceae
+گردوی برزیل|Brazil nut|Bertholletia excelsa|y=1.5,pr=9,tm=12,juv=10
+@nut tree-trop Arecaceae
+فوفل|Betel nut|Areca catechu|y=2,pr=3,tm=12,m=palm

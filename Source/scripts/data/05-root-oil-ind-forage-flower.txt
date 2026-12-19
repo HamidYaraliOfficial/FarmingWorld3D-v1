@@ -1,0 +1,208 @@
+@tuber tuber-cool Solanaceae
+سیب‌زمینی|Potato|Solanum tuberosum|d=120,y=35
+~آگریا:Agria;مارفونا:Marfona;سانته:Santé;راسِت بربانک:Russet Burbank;یوکن گلد:Yukon Gold;دزیره:Désirée;کینگ ادوارد:King Edward;فریتلا:Fritella;بنفش پرو:Purple Peruvian
+@tuber tuber-trop Convolvulaceae
+سیب‌زمینی شیرین|Sweet potato|Ipomoea batatas|d=130,y=25,pr=.5
+~بیوریگارد:Beauregard;جورجیا جت:Georgia Jet;بنفش اوکیناوا:Okinawan Purple;جپانیز:Japanese Satsumaimo
+@tuber tuber-trop Euphorbiaceae
+کاساوا (مانیوک)|Cassava|Manihot esculenta|d=300,y=20,pr=.2,dr=.8
+@tuber tuber-trop Dioscoreaceae
+یام|Yam|Dioscorea alata|d=240,y=20,pr=.6
+یام سفید|White yam|Dioscorea rotundata|d=250,y=18,pr=.7
+یام ژاپنی|Chinese yam|Dioscorea polystachya|d=220,y=20,pr=1.5,tm=-10,to=16-28
+@tuber tuber-trop Araceae
+تارو|Taro|Colocasia esculenta|d=240,y=15,pr=.7,dn=.1,m=paddy
+شاهی‌تارو (تانیا)|Tannia|Xanthosoma sagittifolium|d=270,y=12,pr=.6
+کنجاک|Konjac|Amorphophallus konjac|d=240,y=15,pr=1.5,lt=partial
+@tuber tuber-cool Asteraceae
+کلم‌زمینی (آرتیشو اورشلیم)|Jerusalem artichoke|Helianthus tuberosus|d=200,y=30,pr=.4,tm=-30
+یاکون|Yacon|Smallanthus sonchifolius|d=220,y=40,pr=.8,tm=0
+@tuber tuber-cool Oxalidaceae
+اوکا|Oca|Oxalis tuberosa|d=220,y=12,pr=1.5,tm=-4
+@tuber tuber-cool Basellaceae
+اولوکو|Ulluco|Ullucus tuberosus|d=200,y=10,pr=1.5,tm=-3
+@tuber tuber-cool Tropaeolaceae
+ماشوا|Mashua|Tropaeolum tuberosum|d=220,y=18,pr=1,tm=-5
+@tuber tuber-trop Fabaceae
+جیکاما|Jicama|Pachyrhizus erosus|d=180,y=40,pr=.9
+@tuber tuber-trop Marantaceae
+آروروت|Arrowroot|Maranta arundinacea|d=300,y=12,pr=2
+@tuber tuber-trop Nelumbonaceae
+لوتوس (ریشه نیلوفر)|Lotus root|Nelumbo nucifera|d=180,y=12,pr=1.8,dn=.02,m=paddy
+@tuber tuber-trop Cyperaceae
+بادام‌زمینی چینی (شاه‌بلوط آبی)|Water chestnut|Eleocharis dulcis|d=210,y=15,pr=1.5,dn=.02,m=paddy
+بادام زمینی شیرین (چوفا)|Tiger nut|Cyperus esculentus|d=120,y=8,pr=2.5,tm=5
+@tuber tuber-trop Lamiaceae
+کلم‌چینی ریشه‌ای (چینی آرتیشو)|Chinese artichoke|Stachys affinis|d=180,y=12,pr=3,tm=-10
+@tuber tuber-trop Zingiberaceae
+زردچوبه|Turmeric|Curcuma longa|d=270,y=18,pr=1.8
+زنجبیل|Ginger|Zingiber officinale|d=240,y=20,pr=2
+گالانگال|Galangal|Alpinia galanga|d=300,y=15,pr=3
+@root rootveg Brassicaceae
+ماکا|Maca|Lepidium meyenii|d=240,y=6,pr=6,tm=-8,to=5-15,tx=25
+@root rootveg Apiaceae
+سیسارون|Skirret|Sium sisarum|d=200,y=15,pr=2
+اسکاچ لواج|Alexanders|Smyrnium olusatrum|d=180,y=10
+@root rootveg Amaranthaceae
+چغندر قند|Sugar beet|Beta vulgaris subsp. vulgaris 'Sugar'|d=180,y=65,pr=.05,sa=7,tool=root
+~پلی‌ژرم:Polygerm;مونوژرم:Monogerm
+چغندر علوفه‌ای|Mangel (Fodder beet)|Beta vulgaris 'Fodder'|d=170,y=90,pr=.04
+@root rootveg Brassicaceae
+تربچه سیاه|Black radish|Raphanus sativus var. niger|d=80,y=30,pr=.6
+تربچه هندی (مولی)|Mooli|Raphanus sativus var. longipinnatus 'Mooli'|d=60,y=45,pr=.3
+شلغم ژاپنی (کابو)|Kabu turnip|Brassica rapa 'Kabu'|d=45,y=30,pr=.8
+@root herb-cool Apiaceae
+شیرین‌بیان|Licorice|Glycyrrhiza glabra|d=1080,y=3,pr=8,life=p,juv=3,yrs=15,tm=-25,dr=.9|f=Fabaceae
+زنجبیل خوراکی (انگلیکا)|Angelica|Angelica archangelica|d=200,y=3,pr=6,life=b
+@oil oil-cool Brassicaceae
+کلزا|Rapeseed (Canola)|Brassica napus|d=230,y=3,pr=.55
+~هایولا:Hyola;زرفام:Zarfam;اوپرا:Opera
+خردل زرد|Yellow mustard|Sinapis alba|d=100,y=1.5,pr=.9
+خردل سیاه|Black mustard|Brassica nigra|d=100,y=1.4,pr=1.5
+شبدرک کاملینا|Camelina|Camelina sativa|d=100,y=1.5,pr=.7,dr=.7
+خردل هندی|Indian mustard|Brassica juncea 'Oil'|d=110,y=1.6,pr=.8
+@oil oil-cool Linaceae
+کتان روغنی|Flax (Linseed)|Linum usitatissimum|d=110,y=1.5,pr=.8
+@oil oil-cool Boraginaceae
+گل گاوزبان روغنی (بورج)|Borage|Borago officinalis|d=100,y=1,pr=4
+@oil oil-warm Asteraceae
+آفتابگردان روغنی|Oilseed sunflower|Helianthus annuus|d=125,y=2.8,pr=.55
+~آذرگل:Azargol;هایسان:Hysun;پیونیر:Pioneer-type
+آفتابگردان آجیلی|Confectionery sunflower|Helianthus annuus 'Confection'|d=130,y=2.2,pr=1.2
+گلرنگ|Safflower|Carthamus tinctorius|d=140,y=2,pr=.7,dr=.85,sa=8
+~اصفهان محلی:Isfahan local;آمریکایی:US-type
+نیژر|Niger seed|Guizotia abyssinica|d=110,y=.8,pr=1
+@oil oil-warm Pedaliaceae
+کنجد|Sesame|Sesamum indicum|d=110,y=1,pr=1.8,dr=.8
+@oil oil-warm Euphorbiaceae
+کرچک|Castor bean|Ricinus communis|d=160,y=1.5,pr=.9,dr=.85
+@oil oil-warm Cucurbitaceae
+کدو تخمه‌کاغذی|Hull-less pumpkin|Cucurbita pepo var. styriaca|d=120,y=.8,pr=5
+@ind fiber-warm Malvaceae
+پنبه|Upland cotton|Gossypium hirsutum|d=170,y=3.5,pr=1.1
+~ورامین:Varamin;ساحل:Sahel;ددر:Deltapine
+پنبه ماکو|Egyptian cotton|Gossypium barbadense|d=190,y=2.8,pr=1.8
+پنبه درختی|Tree cotton|Gossypium arboreum|d=180,y=2,pr=1
+کنف|Kenaf|Hibiscus cannabinus|d=150,y=8,pr=.3
+چای ترش (کارکده)|Roselle|Hibiscus sabdariffa|d=150,y=1.8,pr=4
+جوت|Jute|Corchorus olitorius|d=130,y=3,pr=.6,w=8
+@ind fiber-cool Cannabaceae
+رازک|Hops|Humulus lupulus|life=p,juv=1,yrs=15,d=180,y=2,pr=12,m=vine,tm=-30
+@ind fiber-cool Linaceae
+کتان الیافی|Fibre flax|Linum usitatissimum 'Fibre'|d=100,y=6,pr=.45
+@ind fiber-cool Urticaceae
+گزنه الیافی|Ramie|Boehmeria nivea|life=p,juv=1,yrs=10,hv=3,d=60,y=3,pr=1.4,tm=-5
+@ind sugar-trop Poaceae
+نیشکر|Sugarcane|Saccharum officinarum|y=75
+@ind sugar-trop Poaceae
+بامبو غذایی (بامبوسا)|Giant bamboo|Bambusa vulgaris|y=20,pr=.2,juv=3,yrs=40,hv=1
+@ind oil-warm Solanaceae
+تنباکو|Tobacco|Nicotiana tabacum|d=120,y=2.5,pr=2.2,meth=transplant
+@ind herb-warm Asteraceae
+استویا|Stevia|Stevia rebaudiana|life=p,juv=0,yrs=4,d=100,y=3,pr=6,hv=3,tm=3
+@ind herb-med Rubiaceae
+روناس|Madder|Rubia tinctorum|d=1080,y=2,pr=5,juv=3,hv=1
+@ind herb-warm Fabaceae
+نیل (ایندیگو)|Indigo|Indigofera tinctoria|d=120,y=3,pr=3
+@ind oil-warm Asteraceae
+گلرنگ رنگی|Dyer's safflower|Carthamus tinctorius 'Dye'|d=130,y=.5,pr=8
+@ind tree-subtrop Pinaceae
+کاج رزین|Resin pine|Pinus pinaster|y=1,pr=1,juv=15,yrs=60,tm=-18
+@ind tree-trop Euphorbiaceae
+درخت لاستیک|Rubber tree|Hevea brasiliensis|y=1.6,pr=1.8,juv=6,yrs=30,tm=10,to=22-30
+@ind tree-trop Theaceae
+چای|Tea plant|Camellia sinensis|y=3,pr=3,juv=3,yrs=50,hv=4,tm=-8,to=15-28,ph=4.5-6,so=acidic,m=shrub
+~آسام:Assam;دارجیلینگ:Darjeeling;لاهیجان:Lahijan
+@ind tree-trop Arecaceae
+نخل ساگو|Sago palm|Metroxylon sagu|y=10,pr=.6,tm=12,m=palm
+@ind tree-nut-warm Pinaceae
+خرزهره صمغی (بادام صمغی)|Gum tragacanth shrub|Astragalus gossypinus|y=.3,pr=60,dr=.99,juv=3|f=Fabaceae
+@ind tree-nut-warm Apiaceae
+آنغوزه|Asafoetida|Ferula assa-foetida|y=.2,pr=45,dr=.97,juv=5,life=p|f=Apiaceae
+@forage forage-grass Poaceae
+چچم یکساله|Annual ryegrass|Lolium multiflorum|life=a,d=110,y=12
+چچم چندساله|Perennial ryegrass|Lolium perenne|y=12
+علف بره|Meadow fescue|Festuca pratensis|y=11
+فستوکای بلند|Tall fescue|Festuca arundinacea|y=14,dr=.65
+علف گندمی|Crested wheatgrass|Agropyron cristatum|y=7,dr=.9,tm=-30
+تیموتی|Timothy grass|Phleum pratense|y=11,tm=-30
+علف باغ|Orchardgrass|Dactylis glomerata|y=13
+علف مرتعی (کنتاکی بلوگراس)|Kentucky bluegrass|Poa pratensis|y=8,tm=-30
+یولاف علوفه‌ای|Fodder oat|Avena sativa 'Fodder'|life=a,d=90,y=9
+جو علوفه‌ای|Fodder barley|Hordeum vulgare 'Fodder'|life=a,d=85,y=8
+@forage forage-legume Fabaceae
+یونجه|Alfalfa|Medicago sativa|y=18,sa=4
+~همدانی:Hamedani;بغدادی:Baghdadi;یزدی:Yazdi;نیکشهری:Nikshahri
+شبدر قرمز|Red clover|Trifolium pratense|y=10
+شبدر سفید|White clover|Trifolium repens|y=7
+شبدر برسیم|Berseem clover|Trifolium alexandrinum|y=14,tm=-5
+شبدر ایرانی|Persian clover|Trifolium resupinatum|y=9
+شبدر شیرین (ملیلوتوس)|Sweet clover|Melilotus officinalis|y=9
+اسپرس|Sainfoin|Onobrychis viciifolia|y=8,dr=.85,ph=6.5-8.5
+گاودانه علوفه‌ای|Birdsfoot trefoil|Lotus corniculatus|y=8
+@forage forage-warm Poaceae
+علف سودان|Sudangrass|Sorghum × drummondii|y=25
+علف فیل|Napier grass|Cenchrus purpureus|y=60,tm=10,w=7
+علف برمودا|Bermudagrass|Cynodon dactylon|y=15,dr=.85
+علف ماریتی (گینه)|Guinea grass|Megathyrsus maximus|y=35,tm=10
+ذرت علوفه‌ای|Silage maize|Zea mays 'Silage'|life=a,d=110,y=45,pr=.04
+سورگوم علوفه‌ای|Forage sorghum|Sorghum bicolor 'Forage'|life=a,d=100,y=40,pr=.04
+@flower flower-annual Asteraceae
+گل جعفری|Marigold|Tagetes erecta|d=90
+زینیا|Zinnia|Zinnia elegans|d=85
+مینای چمنی|Cosmos|Cosmos bipinnatus|d=85
+آفتابگردان زینتی|Ornamental sunflower|Helianthus annuus 'Ornamental'|d=80
+گل همیشه‌بهار|Pot marigold|Calendula officinalis|d=75,tm=-5,to=10-22
+اطلسی (گل ستاره‌ای)|China aster|Callistephus chinensis|d=100
+گل ناز|Gerbera|Gerbera jamesonii|life=p,juv=0,yrs=3,d=120,y=6,pr=3
+@flower flower-annual Solanaceae
+اطلسی|Petunia|Petunia × hybrida|d=90
+@flower flower-annual Violaceae
+بنفشه|Pansy|Viola × wittrockiana|d=100,tm=-10,to=8-18,ss=2
+@flower flower-annual Caryophyllaceae
+میخک|Carnation|Dianthus caryophyllus|life=p,juv=0,yrs=3,d=140,y=8,pr=2.5
+@flower flower-annual Plantaginaceae
+گل میمون|Snapdragon|Antirrhinum majus|d=110,tm=-5,to=12-22
+@flower flower-annual Amaranthaceae
+تاج‌خروس|Cockscomb|Celosia argentea|d=95
+@flower flower-annual Brassicaceae
+شب‌بو|Stock|Matthiola incana|d=110,tm=-5,to=10-20
+@flower flower-annual Fabaceae
+نخود‌عطری|Sweet pea|Lathyrus odoratus|d=95,tm=-6,to=10-20
+@flower flower-annual Convolvulaceae
+نیلوفر پیچ|Morning glory|Ipomoea purpurea|d=90
+@flower flower-bulb Liliaceae
+لاله|Tulip|Tulipa gesneriana
+~دارو:Darwin hybrid;تریومف:Triumph
+سوسن|Lily|Lilium longiflorum|d=140
+@flower flower-bulb Amaryllidaceae
+نرگس|Daffodil|Narcissus pseudonarcissus|d=130
+نرگس شیراز|Paperwhite narcissus|Narcissus tazetta|d=120,tm=-5
+سنبل|Hyacinth|Hyacinthus orientalis|d=120,f=Asparagaceae
+@flower flower-bulb Iridaceae
+زنبق|Iris|Iris germanica|life=p,juv=1,yrs=6,d=150
+گلایل|Gladiolus|Gladiolus × hortulanus|d=110,tm=0,to=15-25,ss=0
+@flower flower-bulb Ranunculaceae
+آنمون|Anemone|Anemone coronaria|d=130
+آلاله|Persian buttercup|Ranunculus asiaticus|d=130
+@flower flower-shrub Rosaceae
+گل محمدی|Damask rose|Rosa × damascena|y=3,pr=8
+گل رز|Garden rose|Rosa × hybrida|y=5,pr=3
+~رد نائومی:Red Naomi;ایگل:Avalanche;تاج‌محل:Taj Mahal
+نسترن|Dog rose|Rosa canina 'Ornamental'|y=2,pr=3
+@flower flower-shrub Paeoniaceae
+گل صد‌تومانی (صد‌پرپر)|Peony|Paeonia lactiflora|y=3,pr=6,tm=-35|f=Paeoniaceae
+@flower flower-shrub Hydrangeaceae
+ادریسی|Hydrangea|Hydrangea macrophylla|y=3,pr=4,ph=5-6.5
+@flower flower-shrub Oleaceae
+یاس|Jasmine|Jasminum officinale|y=2,pr=12
+@flower flower-shrub Theaceae
+کاملیا|Camellia|Camellia japonica|y=2,pr=5,ph=5-6.5
+@flower flower-shrub Apocynaceae
+خرزهره|Oleander|Nerium oleander|y=2,pr=2,dr=.95
+@flower flower-shrub Lamiaceae
+اسطوخودوس زینتی|Ornamental lavender|Lavandula stoechas|y=3,pr=4
+@flower flower-bulb Iridaceae
+زعفران|Saffron crocus|Crocus sativus|d=240,y=.008,pr=1500,dr=.7,sr=300000,sd=.08,unit=pl,tm=-18,to=10-23,life=p,yrs=8|f=Iridaceae
+@flower flower-bulb Colchicaceae
+گل‌حسرت (کلشیکوم)|Autumn crocus|Colchicum autumnale|d=240,y=.3,pr=40,life=p,yrs=6

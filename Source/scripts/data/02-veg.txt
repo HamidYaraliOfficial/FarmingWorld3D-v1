@@ -1,0 +1,125 @@
+@veg leafy Asteraceae
+کاهو|Lettuce|Lactuca sativa|d=60
+~رومن:Romaine;آیسبرگ:Iceberg;باترهد:Butterhead;لولو روسو:Lollo Rosso;برگ‌بلوطی:Oakleaf;لیتل جم:Little Gem;باتاویا:Batavia
+کاهوی وحشی|Prickly lettuce|Lactuca serriola|d=70,y=10
+اندیو|Endive|Cichorium endivia|d=75
+~اسکاردل:Escarole;فریزه:Frisée
+کاسنی|Chicory|Cichorium intybus|d=85
+~رادیکیو:Radicchio;شاخ‌بزی:Belgian endive (Witloof)
+کنگر فرنگی|Globe artichoke|Cynara cardunculus var. scolymus|life=p,juv=1,yrs=6,d=200,y=8,pr=1.4,m=shrub
+کنگر خوراکی|Cardoon|Cynara cardunculus|life=p,juv=1,yrs=6,d=200,y=15,pr=.8,m=shrub
+قاصدک خوراکی|Dandelion greens|Taraxacum officinale|d=70,y=10
+@veg leafy Amaranthaceae
+اسفناج|Spinach|Spinacia oleracea|d=50,tm=-10
+~بلومزدیل:Bloomsdale;ویروفلی:Viroflay;ملبورن:Melbourne
+چغندر برگ (سیلو)|Swiss chard|Beta vulgaris subsp. cicla|d=65,y=25
+~برایت لایتس:Bright Lights;فوردهوک جاینت:Fordhook Giant
+سلمه‌ترب|Orache|Atriplex hortensis|d=60,y=15
+تاج‌خروس برگی|Leaf amaranth|Amaranthus tricolor|d=45,y=20,tm=6,to=20-32
+سلمه|Lamb's quarters|Chenopodium album|d=55,y=12
+@veg leafy Brassicaceae
+شاهی|Garden cress|Lepidium sativum|d=25,y=8
+شاهی آبی|Watercress|Nasturtium officinale|d=40,y=10,m=paddy
+اسفناج ایتالیایی (آروگولا)|Arugula (Rocket)|Eruca vesicaria|d=35,y=10
+میزونا|Mizuna|Brassica rapa var. japonica|d=45
+تاتسوی|Tatsoi|Brassica rapa subsp. narinosa|d=45
+پک‌چوی|Pak choi|Brassica rapa subsp. chinensis|d=50
+کلم چینی|Chinese cabbage|Brassica rapa subsp. pekinensis|d=70,y=45
+خردل سبز|Mustard greens|Brassica juncea|d=45
+کوماتسونا|Komatsuna|Brassica rapa var. perviridis|d=40
+@veg leafy Others
+خرفه|Purslane|Portulaca oleracea|d=45,y=12,dr=.9,tm=5,to=20-32|f=Portulacaceae
+ترشک|Garden sorrel|Rumex acetosa|d=60,y=15|f=Polygonaceae
+اسفناج زلاندنو|New Zealand spinach|Tetragonia tetragonioides|d=70,y=12,tm=3,to=16-28|f=Aizoaceae
+سالاد کلم‌پیچ (ماش‌سالاد)|Lamb's lettuce|Valerianella locusta|d=60,y=8,tm=-12|f=Caprifoliaceae
+اسفناج مالابار|Malabar spinach|Basella alba|d=70,y=15,tm=10,to=24-34|f=Basellaceae
+اسفناج آبی|Water spinach|Ipomoea aquatica|d=55,y=25,tm=10,to=24-34,m=paddy|f=Convolvulaceae
+@veg brassica Brassicaceae
+کلم|Cabbage|Brassica oleracea var. capitata|d=95
+~ساوی:Savoy;کلم قرمز:Red cabbage;ژانویه کینگ:January King;گلدن آکر:Golden Acre
+گل‌کلم|Cauliflower|Brassica oleracea var. botrytis|d=90,y=25,pr=.8
+~اسنوبال:Snowball;رومانسکو:Romanesco;بنفش:Purple
+کلم بروکلی|Broccoli|Brassica oleracea var. italica|d=85,y=14,pr=1
+~کالابرزه:Calabrese;والتهام ۲۹:Waltham 29
+کلم بروکسل|Brussels sprouts|Brassica oleracea var. gemmifera|d=140,y=15,pr=1.2
+~لانگ آیلند:Long Island Improved
+کلم قمری|Kohlrabi|Brassica oleracea var. gongylodes|d=60,y=30
+~ویینا:Vienna
+کلم پیچ (کیل)|Kale|Brassica oleracea var. sabellica|d=60,y=20,pr=1
+~لاسیناتو:Lacinato;سیاه توسکانی:Tuscan;قرمز روسی:Red Russian
+کلم برگ|Collard greens|Brassica oleracea var. viridis|d=70,y=25
+گای‌لان (بروکلی چینی)|Chinese broccoli|Brassica oleracea var. alboglabra|d=60,y=18
+@veg rootveg Apiaceae
+هویج|Carrot|Daucus carota subsp. sativus|d=90,y=40
+~نانت:Nantes;شانتنه:Chantenay;امپراتور:Imperator;دانورز:Danvers;بنفش:Purple Haze
+جعفری ریشه‌ای|Parsley root|Petroselinum crispum var. tuberosum|d=120,y=20
+کرفس ریشه‌ای|Celeriac|Apium graveolens var. rapaceum|d=130,y=30
+زردک|Parsnip|Pastinaca sativa|d=150,y=25
+@veg rootveg Brassicaceae
+تربچه|Radish|Raphanus sativus|d=30,y=20,tm=-3
+~چری بل:Cherry Belle;صبحانه فرانسوی:French Breakfast;سیاه:Black Spanish
+تربچه دایکون|Daikon|Raphanus sativus var. longipinnatus|d=65,y=50
+شلغم|Turnip|Brassica rapa subsp. rapa|d=55,y=35
+کلم‌ریشه (شلغم سوئدی)|Rutabaga|Brassica napus var. napobrassica|d=100,y=50
+ترب سفید|Horseradish|Armoracia rusticana|life=p,juv=1,yrs=5,d=240,y=10,pr=2,tm=-30
+@veg rootveg Amaranthaceae
+چغندر قرمز|Red beet|Beta vulgaris subsp. vulgaris|d=75,y=40
+~دترویت:Detroit Dark Red;چیوجیا:Chioggia;طلایی:Golden
+@veg rootveg Asteraceae
+باغ بهار (ریش‌بز)|Salsify|Tragopogon porrifolius|d=140,y=15
+اسکورزونرا|Scorzonera|Scorzonera hispanica|d=150,y=14
+بارانک (باباآدم)|Burdock|Arctium lappa|d=120,y=20
+@veg bulb Amaryllidaceae
+پیاز|Onion|Allium cepa|d=150
+~یلو سوییت اسپانیش:Yellow Sweet Spanish;رد کریول:Red Creole;وایت لیسبون:White Lisbon;تگزاس گرانو:Texas Grano
+پیازچه|Spring onion|Allium fistulosum|d=70,y=25
+سیر|Garlic|Allium sativum|d=210,y=8,pr=3
+~موزیک:Music;کالیفرنیا ارلی:California Early;سیلورسکین:Silverskin
+سیر فیل|Elephant garlic|Allium ampeloprasum var. ampeloprasum|d=240,y=9,pr=3
+موسیر|Persian shallot|Allium hirtifolium|life=p,d=300,y=3,pr=12,tm=-20
+موسیر هلندی (شالوت)|Shallot|Allium cepa var. aggregatum|d=110,y=15,pr=1.5
+تره فرنگی|Leek|Allium porrum|d=150,y=35,pr=.8
+~مالسبورگ:Musselburgh;کینگ ریچارد:King Richard
+تره‌تیزک (گندنا)|Garlic chives|Allium tuberosum|life=p,d=80,y=12,hv=4
+گندنای معمولی|Chives|Allium schoenoprasum|life=p,d=70,y=10,hv=4
+ریکیو|Rakkyo|Allium chinense|d=200,y=10
+سیر کوهی (رمپ)|Ramps|Allium tricoccum|life=p,d=300,y=4,pr=8
+@veg fruitveg Solanaceae
+فلفل دلمه‌ای|Bell pepper|Capsicum annuum var. grossum|d=130,y=40,pr=1
+~کالیفرنیا واندر:California Wonder;زرد:Golden Calwonder
+فلفل شیرین موزی|Banana pepper|Capsicum annuum 'Banana'|d=125,y=25,pr=.9
+فلفل کوبانلا|Cubanelle pepper|Capsicum annuum 'Cubanelle'|d=120,y=25,pr=.9
+فلفل هالوپینو|Jalapeño pepper|Capsicum annuum 'Jalapeño'|d=130,y=20,pr=1.2
+فلفل قرمز (کاین)|Cayenne pepper|Capsicum annuum 'Cayenne'|d=140,y=12,pr=2
+فلفل سرانو|Serrano pepper|Capsicum annuum 'Serrano'|d=135,y=15,pr=1.6
+فلفل آناهایم|Anaheim pepper|Capsicum annuum 'Anaheim'|d=135,y=20,pr=1.3
+فلفل تاباسکو|Tabasco pepper|Capsicum frutescens|d=150,y=8,pr=3
+فلفل هابانرو|Habanero|Capsicum chinense 'Habanero'|d=160,y=10,pr=4
+فلفل اسکاچ بانت|Scotch bonnet|Capsicum chinense 'Scotch Bonnet'|d=160,y=10,pr=4
+فلفل آجی آمارییو|Aji amarillo|Capsicum baccatum|d=160,y=10,pr=3
+فلفل روکوتو|Rocoto|Capsicum pubescens|d=180,y=8,pr=3,tm=3,to=16-26
+بادمجان|Eggplant|Solanum melongena|d=130,y=45
+~بلک بیوتی:Black Beauty;بنفش بلند:Long Purple;تایلندی سبز:Thai Green;رزا بیانکا:Rosa Bianca;گرافیتی:Graffiti
+بادمجان آفریقایی|African eggplant|Solanum aethiopicum|d=130,y=25
+گوجه‌سبز مکزیکی (تماتیلو)|Tomatillo|Physalis philadelphica|d=100,y=20,pr=1.2
+پپینو|Pepino|Solanum muricatum|d=150,y=25,pr=1.5,tm=3
+نارانخیلا|Naranjilla|Solanum quitoense|life=p,juv=1,yrs=4,d=270,y=15,pr=1.8,tm=8,to=18-26
+@veg fruitveg Malvaceae
+بامیه|Okra|Abelmoschus esculentus|d=100,y=12,pr=1,tm=10,to=24-34
+~کلمسون اسپاینلس:Clemson Spineless;برگاندی:Burgundy
+@veg cereal-warm Poaceae
+ذرت شیرین|Sweet corn|Zea mays var. saccharata|d=90,y=12,pr=.4,tool=hand,stor=7
+~سیلور کوئین:Silver Queen;گلدن بنتام:Golden Bantam;پیچز اند کریم:Peaches and Cream
+@veg legume-warm Fabaceae
+لوبیا سبز|Green bean|Phaseolus vulgaris 'Snap'|d=65,y=10,pr=.8,tool=hand,stor=7
+~بلو لیک:Blue Lake;پرووایدر:Provider;کانتندر:Contender;کنتاکی واندر:Kentucky Wonder
+لوبیای بلند (آسپاراگوس)|Yardlong bean|Vigna unguiculata subsp. sesquipedalis|d=75,y=10,pr=1.2,tool=hand
+نخود برفی|Snow pea|Pisum sativum var. saccharatum|d=75,y=8,pr=1.5,tm=-6,to=10-22,tool=hand
+نخود اسنپ|Snap pea|Pisum sativum var. macrocarpon|d=75,y=8,pr=1.5,tm=-6,to=10-22,tool=hand
+@veg herb-cool Apiaceae
+کرفس|Celery|Apium graveolens var. dulce|d=120,y=50,pr=.6,w=6,meth=transplant
+رازیانه خوراکی (سیر بوی)|Florence fennel|Foeniculum vulgare var. azoricum|d=90,y=25,pr=.8
+@veg herb-med Asparagaceae
+مارچوبه|Asparagus|Asparagus officinalis|d=360,y=5,pr=3,juv=3,yrs=15,m=forage,tm=-30
+@veg tropical-herb Polygonaceae
+ریواس|Rhubarb|Rheum rhabarbarum|d=200,y=30,pr=1,tm=-30,to=10-22,tx=32,ph=5.5-7
