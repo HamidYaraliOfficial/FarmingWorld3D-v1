@@ -1,0 +1,53 @@
+نام فارسی برنامه
+دنیای کشاورزی
+
+نام انگلیسی برنامه
+FARMING WORLD 3D
+
+توضیحات کوتاه فارسی
+شبیه‌ساز سه‌بعدی و آفلاین کشاورزی با ۱۰۰۰ محصول و آکادمی آموزشی
+
+توضیحات کوتاه انگلیسی
+Offline 3D farming simulator with over 1000 crops and a farming academy
+
+توضیحات فارسی
+«دنیای کشاورزی» یک شبیه‌ساز سه‌بعدی کشاورزی و مدیریت مزرعه است که کاملاً آفلاین اجرا می‌شود.
+
+شما با یک مزرعهٔ کوچک در آرمانیا، کشوری خیالی با ۱۵ منطقهٔ اقلیمی، شروع می‌کنید و با شخم، کاشت، آبیاری، کوددهی، مبارزه با آفات و بیماری‌ها و برداشت، مزرعه‌تان را گسترش می‌دهید.
+
+امکانات بازی:
+- دیتابیس بیش از ۱۰۰۰ محصول کشاورزی (غلات، حبوبات، سبزی، میوه، خشکبار، دارویی، معطر، روغنی، صنعتی، ریشه‌ای، غده‌ای، علوفه و گل) با نام فارسی، انگلیسی و علمی، خاک و اقلیم مناسب، مراحل رشد، آفات و اقتصاد
+- کاتالوگ محصولات با جست‌وجو، فیلتر منطقه، فصل، خاک و اقلیم و مقایسهٔ محصولات
+- دنیای سه‌بعدی با شب و روز، چهار فصل و آب‌وهوا (باران، طوفان، برف، مه و باد)
+- رشد مرحله‌ای گیاهان و درختان، باغ، گلخانه، آبیاری قطره‌ای و آبیاری هوشمند
+- ماشین‌آلات کاربردی مثل تراکتور، گاوآهن، بذرکار، کمباین، دروگر و دستگاه برداشت میوه
+- بازار با قیمت پویا، قرارداد با فروشگاه‌ها، خرید و اجارهٔ زمین، استخدام کارگر، دامداری، زنبورداری، پرورش ماهی و کارخانه‌های فرآوری
+- آزمایشگاه خاک و آب همراه با توصیهٔ کارشناس
+- آکادمی کشاورزی با ۴۹ درس دوزبانه، آزمون و تمرین عملی
+- پنج حالت بازی، سه اسلات ذخیره و ذخیرهٔ خودکار
+- رابط فارسی و انگلیسی
+
+بدون نیاز به اینترنت، بدون تبلیغ، بدون خرید درون‌برنامه‌ای و بدون درخواست هیچ مجوزی. نیازمند اندروید ۷ یا بالاتر.
+
+سازندگان: حمید یارعلی و حامد یارعلی
+
+توضیحات انگلیسی
+FARMING WORLD 3D is a fully offline 3D farming simulator and farm management game.
+
+You start with a small farm in ARMANIA, a fictional country with 15 climate regions. Till, sow, irrigate, fertilize, fight pests and diseases, and harvest to grow your farming business.
+
+Game features:
+- A database of more than 1000 crops (cereals, pulses, vegetables, fruit, nuts, medicinal, aromatic, oil, industrial, root, tuber, forage and flowers) with Persian, English and scientific names, suitable soil and climate, growth stages, pests and economics
+- Crop catalog with search, region, season, soil and climate filters, and crop comparison
+- 3D world with a day and night cycle, four seasons and weather (rain, storms, snow, fog and wind)
+- Staged plant and tree growth, orchards, greenhouses, drip irrigation and smart irrigation
+- Usable machinery such as tractor, plow, seeder, combine, mower and fruit harvester
+- Dynamic market prices, contracts with shops, buying and renting land, hiring workers, livestock, beekeeping, fish farming and processing factories
+- Soil and water laboratory with agronomist advice
+- Agriculture Academy with 49 bilingual lessons, quizzes and practical tasks
+- Five game modes, three save slots and autosave
+- Persian and English interface
+
+No internet required, no ads, no in-app purchases and no permissions requested. Requires Android 7.0 or newer.
+
+Created by Hamid Yarali and Hamed Yarali.
